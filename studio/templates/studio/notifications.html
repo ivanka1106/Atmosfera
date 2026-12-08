@@ -1,0 +1,9 @@
+{% extends 'studio/base.html' %}
+{% load i18n site_text %}
+{% block content %}
+<p><a href="{% url 'profile' %}">Мої заняття</a> · <a href="{% url 'support_inbox' %}">Листування зі студією</a></p><h1>{% translate "Повідомлення" %}</h1>
+<p>{% translate "Підтвердження та зміни ваших записів. Повідомлення зберігаються на сайті; надсилання email і Telegram не підключено." %}</p>
+{% for item in page %}<article><h2>{{ item.title|ui_text }}</h2><p>{{ item.body|ui_text }}</p>{% if item.kind == 'studio_reply' %}<p><a href="{% url 'support_inbox' %}">Відкрити листування зі студією</a></p>{% endif %}<small>{{ item.created_at|date:'d.m.Y H:i' }} {% translate "(Київ) ·" %} {% if item.read_at %}{% translate "Прочитано" %}{% else %}{% translate "Нове" %}{% endif %}</small>
+{% if not item.read_at %}<form method="post" action="{% url 'notification_read' item.pk %}">{% csrf_token %}<button>{% translate "Позначити прочитаним" %}</button></form>{% endif %}</article>{% empty %}<p>{% translate "Повідомлень поки немає. Вони з’являтимуться після нових дій із бронюванням." %}</p>{% endfor %}
+{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}">{% translate "Попередні" %}</a>{% endif %} <span>{% translate "Сторінка" %} {{ page.number }} {% translate "з" %} {{ page.paginator.num_pages }}</span> {% if page.has_next %}<a href="?page={{ page.next_page_number }}">{% translate "Наступні" %}</a>{% endif %}
+{% endblock %}

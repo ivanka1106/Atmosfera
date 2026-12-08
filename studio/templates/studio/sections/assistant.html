@@ -1,0 +1,13 @@
+{% load i18n site_text %}
+
+<section class="card" aria-label="Швидкі запитання"><h2>{% translate "Чим допомогти?" %}</h2>
+{% for unused in '123' %}{% if forloop.counter == 1 %}<form class="inline" method="post">{% csrf_token %}<button name="question" value="{% translate 'Мої бронювання' %}">{% translate "Мої бронювання" %}</button></form>{% elif forloop.counter == 2 %}<form class="inline" method="post">{% csrf_token %}<button name="question" value="{% translate 'Покажи розклад' %}">{% translate "Найближчі заняття" %}</button></form>{% else %}<form class="inline" method="post">{% csrf_token %}<button name="question" value="{% translate 'Як скасувати запис?' %}">{% translate "Скасування запису" %}</button></form>{% endif %}{% endfor %}
+</section>
+{% for turn in history %}<article aria-live="polite"><p><strong>{% translate "Ви:" %}</strong> {{ turn.question }}</p><p><strong>{% translate "Помічник:" %}</strong> {{ turn.answer|ui_text|linebreaksbr }}</p>
+{% if turn.generation_status == 'fallback' %}<p class="pill">{% translate 'Генерація недоступна або відповідь не пройшла перевірку. Показано текст довідки.' %}</p>{% endif %}{% if turn.mode == 'rag' %}<small>{% translate "Відповідь мовної моделі за знайденими матеріалами. Джерела вказано нижче." %}</small>{% endif %}
+{% for item in turn.items %}<p><a href="{{ item.url }}">{{ item.text|ui_text }}</a><br>{{ item.detail|ui_text }}</p>{% endfor %}
+{% if turn.sources %}<p class="smalltext">{% for source in turn.sources %}<span>Джерело: довідка {{ source.slug }} · <a href="{% url 'schedule' %}#{{ source.slug }}">{{ source.title }}</a></span>{% if not forloop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+<form method="post" action="{% url 'assistant' %}?panel=escalate#support">{% csrf_token %}<input type="hidden" name="question" value="{{ turn.question }}"><button>{% translate "Надіслати запитання студії" %}</button></form>
+</article>{% endfor %}
+<p class="muted">Спочатку помічник перевіряє довідку та дані вашого облікового запису. Якщо потрібне особисте рішення, передайте запитання студії. {% if not rag_enabled %}Зараз доступні довідкові відповіді; генерацію мовною моделлю вимкнено.{% endif %}</p><form class="card" method="post">{% csrf_token %}<input type="hidden" name="generation_choice_present" value="1">{{ form.as_p }}<button>{% translate "Запитати" %}</button></form>
+

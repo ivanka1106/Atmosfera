@@ -1,0 +1,12 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<h1>{{ series.title }}</h1>
+<p>{{ series.discipline }} · {{ series.weekday_labels }} · {{ series.start_time|time:'H:i' }} (Київ) · {{ series.duration_minutes }} хв · {{ series.capacity }} місць</p>
+<p>Період {{ series.start_date|date:'d.m.Y' }} - {{ series.end_date|date:'d.m.Y' }}. Дати вже додано до розкладу.</p>
+<p><a href="{% url 'dashboard' %}">Панель студії</a> · <a href="{% url 'schedule' %}">Розклад учасника</a> · <a href="{% url 'series_create' %}">Нова серія</a></p>
+<section class="card"><h2>Продовжити серію</h2>
+<form method="post" action="{% url 'series_extend' series.pk %}">{% csrf_token %}{{ form.as_p }}<button>Додати наступні дати</button></form>
+<p>Продовження додає майбутні дати після поточного кінця періоду. Проведені й скасовані заняття та бронювання зберігаються. Для іншого часу або днів створіть нову серію.</p></section>
+<div class="scroll"><table><thead><tr><th>Дата</th><th>Час за Києвом</th><th>Статус</th></tr></thead><tbody>{% for session in sessions %}<tr><td>{{ session.day|date:'d.m.Y' }}</td><td>{{ session.start_time|time:'H:i' }}</td><td>{{ session.get_status_display }}</td></tr>{% endfor %}</tbody></table></div>
+<p>Бронювання здійснюється на окрему дату. Позначити проведеним або скасувати окреме заняття можна в панелі студії.</p>
+{% endblock %}

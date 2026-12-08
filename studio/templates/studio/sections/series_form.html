@@ -1,0 +1,11 @@
+{% load i18n site_text %}
+<h2>Повторювані заняття</h2>
+<p>Оберіть період і дні тижня. Кожна дата матиме власні місця, записи та відвідування. Час вказано за Києвом; він залишається однаковим при переході на літній або зимовий час.</p>
+
+<form action="{% url 'insights' %}?view=overview&amp;panel=series#series" method="post" class="card">{% csrf_token %}
+{{ form.non_field_errors }}
+{% for field in form %}{% if field.is_hidden %}{{ field }}{{ field.errors }}{% else %}<div style="margin:16px 0">{{ field.label_tag }} {{ field }}{{ field.errors }}</div>{% endif %}{% endfor %}
+<button name="action" value="preview">Переглянути дати</button>
+<button name="action" value="create">Створити всі заняття</button>
+</form>
+{% if preview %}<section class="card"><h2>Буде створено {{ preview|length }} занять</h2><p>Для збереження натисніть «Створити всі заняття».</p><ul>{% for day in preview %}<li>{{ day|date:'l, d.m.Y' }}</li>{% endfor %}</ul></section>{% endif %}

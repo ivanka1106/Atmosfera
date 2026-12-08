@@ -1,0 +1,6 @@
+{% extends "studio/base.html" %}
+{% load i18n site_text %}
+{% block content %}<h1>{% if studio_login %}Вхід для студії{% else %}Вхід до особистого кабінету{% endif %}</h1>
+<p>{% if studio_login %}Доступ лише для персоналу студії. Після входу відкриється ваш робочий простір відповідно до прав облікового запису.{% else %}Записи на практику, повідомлення та особисте листування зі студією.{% endif %}</p><form class="card" method="post">{% csrf_token %}{{ form.as_p }}<input type="hidden" name="next" value="{{ next }}"><button>{% translate "Увійти" %}</button></form>
+<p>{% translate "Ще немає облікового запису?" %} <a href="{% url 'register' %}">{% translate "Зареєструватися" %}</a></p>
+{% endblock %}

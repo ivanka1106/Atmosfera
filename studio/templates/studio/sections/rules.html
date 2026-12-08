@@ -1,0 +1,5 @@
+<span class="eyebrow">Підготовка й участь</span><h2>Правила студії</h2><p>Умови запису, участі й оплати в одному місці. Помічник відповідає за опублікованою довідкою. Для особистого питання скористайтеся сторінкою «Помічник».</p>
+{% if policy_version %}<p class="strip">Редакція {{ policy_version }}. Запис закривається за 30 хвилин до початку. Своєчасне скасування ранкової практики до 21:00 за Києвом напередодні включно. Усі умови відкриті нижче: додатково розгортати відповіді не потрібно.</p>{% else %}<p role="status" class="strip">Оновлення правил ще не завершено. Перед новим записом уточніть чинні умови у студії.</p>{% endif %}
+
+{% for group in groups %}<section class="card" id="group{{ forloop.counter }}"><h2>{{ group.title }}</h2>{% for article in group.articles %}<section id="{{ article.slug }}" class="rule-item"><h3>{{ article.title }}</h3><p>{{ article.body|linebreaksbr }}</p><small>Оновлено {{ article.updated_at|date:'d.m.Y' }}</small></section>{% endfor %}</section>{% endfor %}
+<p>Оплату, залишок пакета, паузи й повернення обліковує студія. Помічник не виконує ці дії автоматично.</p>

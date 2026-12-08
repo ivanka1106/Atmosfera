@@ -1,0 +1,2 @@
+{% extends 'studio/base.html' %}{% load i18n site_text %}
+{% block content %}<h1>{% translate "Зворотний зв’язок" %}</h1><p>{{ booking.session }} · {{ booking.participant }}</p>{% if participant_text %}<article><h2>{% translate "Відгук учасника" %}</h2>{{ participant_text|linebreaksbr }}</article>{% endif %}{% if trainer_text %}<article><h2>{% translate "Відповідь студії" %}</h2>{{ trainer_text|linebreaksbr }}</article>{% endif %}<form method="post" class="card">{% csrf_token %}{{ form.as_p }}<button>{% translate "Зберегти" %}</button></form>{% endblock %}

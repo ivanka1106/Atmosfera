@@ -1,0 +1,12 @@
+
+<h2>{{ title }}</h2><p>{{ description }}</p>
+<p><strong>PyMC-Marketing {{ comparison.versions.pymc_marketing }}</strong> · MAP · HalfFlat · BG/BB</p>
+<p>{{ design }}</p>
+<table><thead><tr><th>{{ labels.method }}</th><th>MAE</th><th>RMSE</th><th>Brier</th><th>Log loss</th><th>{{ labels.total }}</th></tr></thead><tbody>
+{% for row in comparison_rows %}<tr><td>{{ row.name }}</td><td>{{ row.values.mae|floatformat:4 }}</td><td>{{ row.values.rmse|floatformat:4 }}</td><td>{{ row.values.brier|floatformat:4 }}</td><td>{{ row.values.logloss|floatformat:4 }}</td><td>{{ row.values.predicted_total|floatformat:2 }} / {{ row.values.actual_total }}</td></tr>{% endfor %}
+</tbody></table>
+<p>{{ conclusion }}</p><h2>{{ labels.reliability }}</h2><p>{{ reliability }}</p>
+<h2>{{ labels.pause }}</h2><p>{{ pause }}</p>
+<h2>{{ labels.reproduce }}</h2><p><code>python run_model_experiment.py --output model_output</code></p><p><code>python score_weekly.py model_artifacts/synthetic_weekly_history.csv --parameters model_artifacts/bgbb_parameters.json</code></p>
+<p>{{ runtime }}</p><p></p>
+<p><a href="https://www.pymc-marketing.io/en/1.2.0/api/generated/pymc_marketing.clv.models.beta_geo_beta_binom.BetaGeoBetaBinomModel.html">PyMC-Marketing BG/BB</a> · <a href="https://lifetimes.readthedocs.io/en/latest/lifetimes.fitters.html">lifetimes</a></p>

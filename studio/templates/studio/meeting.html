@@ -1,0 +1,2 @@
+{% extends 'studio/base.html' %}{% load i18n site_text %}
+{% block content %}<h1>{% translate "Підключення до заняття" %}</h1><p>{{ session|ui_text }}</p>{% if safe_url %}<a class="button" rel="noopener noreferrer" href="{{ safe_url }}">{% translate "Приєднатися до відеозустрічі" %}</a><p>{% translate "Не передавайте посилання іншим людям. Перехід за посиланням не підтверджує відвідування автоматично." %}</p>{% else %}<p>{% translate "Студія ще не додала посилання. Уточніть спосіб підключення через звернення на сайті." %}</p>{% endif %}{% endblock %}

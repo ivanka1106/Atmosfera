@@ -1,0 +1,5 @@
+{% extends 'studio/base.html' %}{% block content %}<p><a href="{% url 'support_inbox' %}">Усі звернення</a></p><h1>Листування зі студією</h1><article><strong>{{ thread.participant.username }}</strong><p>{{ thread.question|linebreaksbr }}</p><small>{{ thread.created_at|date:'d.m.Y H:i' }}</small></article>
+{% for message in thread_messages %}<article class="{% if message.is_studio %}studio-message{% endif %}"><strong>{% if message.is_studio %}Студія Atmosfera{% else %}{{ thread.participant.username }}{% endif %}</strong><p>{{ message.body|linebreaksbr }}</p><small>{{ message.created_at|date:'d.m.Y H:i' }}</small></article>{% endfor %}
+<p>Статус: {{ thread.get_status_display }}. Нова відповідь знову відкриє звернення.</p>
+<form method="post" class="card">{% csrf_token %}{{ form.as_p }}<button>Надіслати відповідь</button></form>
+{% if user.is_staff %}<form method="post">{% csrf_token %}<button name="action" value="{% if thread.status == 'open' %}close{% else %}reopen{% endif %}">{% if thread.status == 'open' %}Позначити опрацьованим{% else %}Відкрити знову{% endif %}</button></form>{% endif %}{% endblock %}

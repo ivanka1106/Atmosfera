@@ -1,0 +1,27 @@
+{% extends "studio/base.html" %}
+{% load i18n site_text %}
+{% block content %}
+<h1>Заняття та журнал</h1><p>Тут створюються дати й серії, підтверджуються відвідування та скасовуються практики. Показники нижче є сукупними до обраної дати.</p>
+
+<p><a href="{% url 'insights' %}?cutoff={{ cutoff|date:'Y-m-d' }}">{% translate "Розгорнутий аналіз відвідуваності" %}</a></p>
+<form method="get"><label>{% translate "Дата зрізу" %} <input type="date" name="cutoff" value="{{ cutoff|date:'Y-m-d' }}"></label> <button>{% translate "Показати" %}</button></form>
+<div class="grid"><article><strong>{{ held_count }}</strong><br>{% translate "Проведено занять" %}</article><article><strong>{{ visits }} / {{ capacity }}</strong><br>{% translate "Відвідування / місця" %}</article><article><strong>{{ occupancy }}</strong><br>{% translate "Заповненість" %}</article><article><strong>{{ unknown }}</strong><br>{% translate "Невідомі статуси" %}</article></div>
+<h2>{% translate "Серії занять" %}</h2>
+<p><a class="button" href="{% url 'series_create' %}">{% translate "Створити повторювані заняття" %}</a></p>
+{% for series in series_list %}<p><a href="{% url 'series_detail' series.pk %}">{{ series|ui_text }}</a> · до {{ series.end_date|date:'d.m.Y' }}</p>{% endfor %}
+<h2>{% translate "Заплановані заняття" %}</h2><p><a href="/admin/studio/session/add/">{% translate "Створити заняття" %}</a></p>
+{% for session in scheduled %}<article>{{ session|ui_text }}
+<form class="inline" method="post" action="{% url 'session_action' session.pk 'hold' %}">{% csrf_token %}<button>{% translate "Проведено" %}</button></form>
+<form class="inline" method="post" action="{% url 'session_action' session.pk 'cancel' %}">{% csrf_token %}<button>{% translate "Скасувати заняття" %}</button></form>
+</article>{% empty %}<p>{% translate "Запланованих занять немає." %}</p>{% endfor %}
+<h2>{% translate "Профілі учасників" %}</h2>
+<div class="scroll"><table><thead><tr><th>{% translate "Учасник" %}</th><th>{% translate "Візити за 28 днів" %}</th><th>{% translate "Днів без візиту" %}</th><th>{% translate "Активні тижні" %}</th><th>{% translate "Зміна частоти, %" %}</th><th>{% translate "Статус" %}</th></tr></thead>
+<tbody>{% for p in profiles %}<tr><td>{{ p.user_id }}</td><td>{{ p.visits28 }}</td><td>{{ p.recency_days|default_if_none:"—" }}</td><td>{{ p.active_weeks4|default_if_none:"—" }}</td><td>{{ p.frequency_change_pct|default_if_none:"—" }}</td><td>{{ p.segment_label|ui_text }}</td></tr>{% empty %}<tr><td colspan="6">{% translate "Поки немає історії відвідувань." %}</td></tr>{% endfor %}</tbody></table></div>
+<h2>{% translate "Підтвердження відвідувань" %}</h2>
+<div class="scroll"><table><thead><tr><th>{% translate "Заняття" %}</th><th>{% translate "Учасник" %}</th><th>{% translate "Статус" %}</th></tr></thead>
+<tbody>{% for b in bookings %}<tr><td>{{ b.session|ui_text }}</td><td>{{ b.participant }}{% if b.attendance == 'attended' %}<br><a href="{% url 'trainer_feedback' b.pk %}">{% translate "Зворотний зв’язок" %}</a>{% endif %}</td><td>
+<form method="post" action="{% url 'attendance' b.pk %}">{% csrf_token %}
+<select name="attendance" aria-label="Статус {{ b.participant }} на занятті {{ b.session|ui_text }}">
+{% for value,label in statuses %}<option value="{{ value }}" {% if b.attendance == value %}selected{% endif %}>{{ label|ui_text }}</option>{% endfor %}</select>
+<button>{% translate "Зберегти" %}</button></form></td></tr>{% empty %}<tr><td colspan="3">{% translate "Немає бронювань проведених занять." %}</td></tr>{% endfor %}</tbody></table></div>
+<h2>{% translate "Облік пізніх скасувань" %}</h2><p>{% translate "Цей журнал не є платіжною системою. Пізнє скасування не рахується відвідуванням." %}</p>{% for event in late_cancellations %}<article><strong>{{ event.booking.participant }}</strong> · {{ event.booking.session|ui_text }}<p>{{ event.occurred_at|date:"d.m.Y H:i" }} · {{ event.get_review_display|ui_text }}</p>{% if event.review == 'pending' %}<form method="post" action="{% url 'cancellation_review' event.pk %}">{% csrf_token %}<select name="review" aria-label="{% translate 'Результат обліку' %}"><option value="recorded_used">{% translate 'Враховано як використане' %}</option><option value="restored">{% translate 'Заняття повернуто' %}</option></select><input name="reason" maxlength="400" required aria-label="{% translate 'Причина рішення' %}"><button>{% translate 'Зберегти рішення' %}</button></form>{% else %}<p>{{ event.reason }}</p>{% endif %}</article>{% empty %}<p>{% translate 'Пізніх скасувань поки немає.' %}</p>{% endfor %}{% endblock %}

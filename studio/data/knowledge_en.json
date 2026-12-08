@@ -1,0 +1,246 @@
+{
+  "booking": {
+    "title": "Booking a date",
+    "body": "Use your own account and book each date separately, including dates in a series. Self-service booking closes 30 minutes before class, subject to availability. Contact your trainer about later booking. Booking confirmation is not payment confirmation.",
+    "keywords": "book booking reserve registration deadline thirty minutes",
+    "source_sha256": "4336616eb13a3e55230354bdea4e9ef2bee33f73d24aacb64e2ea9e36f22a828",
+    "variants": [
+      {
+        "title": "How to book a class",
+        "body": "Sign in to your own account, open the schedule and select Book for the date you want. A booking is confirmed only after it has been saved successfully. Each date in a series is booked separately.",
+        "keywords": "book booking reserve registration confirmation",
+        "source_sha256": "671184be88f207d1d07ee084ef5967da085c12ba5c1ffef62e9da9f55a73e58a"
+      }
+    ]
+  },
+  "cancel": {
+    "title": "Timely cancellation",
+    "body": "For morning classes, cancel by 21:00 Kyiv time on the previous day, inclusive. For example, cancel a Tuesday 06:00 class by Monday 21:00 without losing the class credit. Timely cancellation keeps the credit; choose another available date within your package validity.",
+    "keywords": "cancel cancellation deadline previous evening 21 reschedule transfer",
+    "source_sha256": "de544291bfa981d3817fd10036d897e2f8846adf0d85151a4f2808c2be08f3da",
+    "variants": [
+      {
+        "title": "How to cancel your booking",
+        "body": "Sign in to the same account, open the schedule and select Cancel booking for your class. This is available while the class is scheduled. Cancelling releases your place. Refund conditions are not defined in this prototype.",
+        "keywords": "cancel cancellation remove booking",
+        "source_sha256": "9fbce3027e302d24b9e6e985ebbf19ba3b5496cf8ea7a08221efb064e53aa04f"
+      }
+    ]
+  },
+  "time": {
+    "title": "Time zone and duration",
+    "body": "Class times and deadlines use Europe/Kyiv. Check the difference from your local time, especially around daylight-saving changes. Each class lists its duration. Automatic conversion to the participant’s time zone is not available.",
+    "keywords": "time timezone kyiv duration daylight saving minutes",
+    "source_sha256": "c5ff0f65e57824011aeef793b899f2a7f67af9c7b577a78ad376100b1bede899",
+    "variants": [
+      {
+        "title": "Class times and duration",
+        "body": "New series use Kyiv time. The duration is shown on the class card. Older classes may have no time specified; ask your trainer. Automatic conversion to the participant’s time zone is not available.",
+        "keywords": "time duration kyiv timezone minutes hour",
+        "source_sha256": "9f4e795b6edd5b8f11e466a2153b653a32f21f58bb2c78622e54e696692c1c76"
+      }
+    ]
+  },
+  "series": {
+    "title": "Recurring series and individual dates",
+    "body": "A recurring schedule creates individual class dates. It does not book the whole series automatically. Choose and book the dates you need. Each date is a separate class for analytics.",
+    "keywords": "series dates recurring automatic all",
+    "source_sha256": "37b5f9534bf1a4dec7ea7d31cc1f4aac1c4ea2113de107eac29d243315fe816b",
+    "variants": [
+      {
+        "title": "Does a series book every date?",
+        "body": "A recurring schedule creates individual class dates. It does not automatically book participants into the whole series. Choose and book each date you need.",
+        "keywords": "series recurring dates automatic all",
+        "source_sha256": "d0e2fe04080e91662e3b8207da72a636f6a3d5ac80676b34e33979cb61ee8dd1"
+      }
+    ]
+  },
+  "account": {
+    "title": "Registration and private access",
+    "body": "Create your own account using Register and sign in with your username and password. Do not send passwords or payment details in chat. The assistant shows only bookings for the signed-in account; a trainer account is not a client account.",
+    "keywords": "register registration login account password privacy",
+    "source_sha256": "59eb55a444266fab41ed7b6a5a6d37d363d83e6a965f44e219793374e9a27a68",
+    "variants": [
+      {
+        "title": "Registration and sign-in",
+        "body": "Create your own account using Register. Sign in with your own username and password. Do not send passwords in the chat. Trainer and participant accounts have different roles.",
+        "keywords": "register registration password username login account sign",
+        "source_sha256": "f0b416bc354ef62b324c46800c39bb711015eea2c1edc818dad97ea8cd727abe"
+      }
+    ]
+  },
+  "notifications": {
+    "title": "Confirmations and notifications",
+    "body": "The website confirms a successful booking or cancellation. Open Notifications for the history, including a class cancelled by the trainer. Email, Telegram, WhatsApp and background reminders are not connected.",
+    "keywords": "notifications confirmation email telegram whatsapp reminder",
+    "source_sha256": "50eef18323ef201d8b85d109628d95b1188b54e44c2fa76fb7d654f4a7e9583d",
+    "variants": [
+      {
+        "title": "Where to find booking confirmation",
+        "body": "A confirmation appears on the website after a successful booking. Open Notifications for the history of bookings, cancellations and classes cancelled by the trainer. Email, Telegram and reminders are not connected.",
+        "keywords": "notification notifications confirmation email telegram reminder",
+        "source_sha256": "baa645baeb6435260b51e6cc2d0ca02a68de25394a71c9058e8a6cf8dc1ab261"
+      }
+    ]
+  },
+  "joining": {
+    "title": "Joining and your private link",
+    "body": "Join 5 minutes before class. After booking, open My practice and the joining page for that class. The link is available to booked participants and staff. If it is missing, contact your trainer. Do not share the link. Opening it does not confirm actual attendance.",
+    "keywords": "join joining connect link meeting zoom video",
+    "source_sha256": "04c5a43eb82bc4cd2a0cbc23c5d67e1a00741ddc71020f77c46587051c869b22",
+    "variants": [
+      {
+        "title": "How to join the video class",
+        "body": "After booking, open My practice, choose the class and open the joining page. Only the booked participant and staff can access the link. If the trainer has not added a link yet, contact her. Opening the link does not confirm actual attendance.",
+        "keywords": "join joining video link meeting zoom connect",
+        "source_sha256": "238365ec519ab3a0670930c049fc5502c663da5a1cf76bc157d1a5c47975dc50"
+      }
+    ]
+  },
+  "format": {
+    "title": "Small-group format",
+    "body": "Atmosfera offers live online classes for up to 10 participants. Each class lists its capacity, date, Kyiv time and duration. Small groups leave time for explanations and feedback.",
+    "keywords": "small group format capacity participants",
+    "source_sha256": "ae06410732f217118f1ee7c2d6f99ac506289ee7a6b0fe648a80ff1f67621e45",
+    "variants": [
+      {
+        "title": "The Atmosfera small-group format",
+        "body": "Atmosfera offers live online practice in small groups. The capacity is shown for each date and does not exceed 10 participants. A booking does not confirm actual attendance.",
+        "keywords": "format small group capacity participants",
+        "source_sha256": "751d33ae67a5db208ee3593ce6ec1489567e7e3008078d2591271cafcaa616b4"
+      }
+    ]
+  },
+  "preparation": {
+    "title": "Preparing for class",
+    "body": "Prepare a mat, a clear space and a stable device with internet, sound and a camera. Check your connection before starting. Ask your trainer about extra equipment.",
+    "keywords": "prepare preparation equipment mat need bring",
+    "source_sha256": "d4f5b8a8a24b99a76e894aba69c257378e17a4acb5c2d91e892bda3db0d9d933",
+    "variants": [
+      {
+        "title": "Preparing for your practice",
+        "body": "Prepare a mat, a clear space and a stable device with internet access. Check sound and video before starting. Ask your trainer about any extra equipment.",
+        "keywords": "prepare preparation mat equipment need bring",
+        "source_sha256": "a925069dfbb018f3677e3989dfcbbbfbc9825dcede5f079e4e207074d51df376"
+      }
+    ]
+  },
+  "camera": {
+    "title": "Camera and sound",
+    "body": "A camera is recommended for feedback. Position your device so the mat and your movements can be seen. With the camera off, your trainer cannot visually assess execution. Mute your microphone when there is background noise.",
+    "keywords": "camera microphone sound video see movements",
+    "source_sha256": "359a7d60bf545ee3112259bc51952ec19a0145ba4bc1564bb64e6677148fb71f",
+    "variants": [
+      {
+        "title": "Camera and sound",
+        "body": "For visual feedback, place the camera so your mat and movements can be seen. When your camera is off, the trainer cannot assess movement visually. Mute your microphone when there is background noise. Ask your trainer about participation with the camera off.",
+        "keywords": "camera microphone sound video position",
+        "source_sha256": "d102935eac3417116ab4d8c188f172cc31a81eae9c34fa980f8e02ca49669743"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy and personal questions",
+    "body": "Do not send passwords or payment details in the chat. The assistant shows only bookings for the current account. Discuss personal questions and practice limitations privately with your trainer.",
+    "keywords": "privacy personal data confidential password",
+    "source_sha256": "93bd617fcc054f5d4510fd0f8c3db7966cdee6dec39cace1794df91ae584c47c"
+  },
+  "recording": {
+    "title": "Privacy and recordings",
+    "body": "Classes are not recorded by default. Recording or sharing other participants’ images or voices requires prior agreement. Do not rely on a replay as a replacement for missed live practice.",
+    "keywords": "record recording replay sharing voice image",
+    "source_sha256": "5cd58ff1b7474fcd485e1c6ed32b1f0b62d35208c085029f9913f03931d24f43",
+    "variants": [
+      {
+        "title": "Class recordings",
+        "body": "Class recordings are not provided in this prototype. Do not rely on a recording as a replacement for a missed class. Recording and use of participants’ images require prior agreement.",
+        "keywords": "record recording replay watch video",
+        "source_sha256": "68c2d57cd6f959371d378778aea65a5ed0f89a8f2bfc4a3b3aa57b5e8c458993"
+      }
+    ]
+  },
+  "support": {
+    "title": "Contacting the trainer",
+    "body": "After an assistant answer, select Save question for trainer to create a website support request. The trainer handles payment, pause, refund and exceptional-case requests. Immediate responses and messenger delivery are not guaranteed.",
+    "keywords": "contact support trainer help request message",
+    "source_sha256": "084928dbcbf6eecc8602176cf280615d66185da0f3f7b7c842513df9ec3af14e",
+    "variants": [
+      {
+        "title": "Contacting your trainer",
+        "body": "After an assistant answer, select Save question for trainer to create a support request on the website. An immediate response or delivery through a messenger is not guaranteed.",
+        "keywords": "contact support trainer question message help",
+        "source_sha256": "93b98d4d985688ec7396710776ea44fb66c98c3c94710e4fc0c2df47cebe3aaa"
+      }
+    ]
+  },
+  "levels": {
+    "title": "First class and experience",
+    "body": "Before your first practice, discuss your experience and whether the format suits you with your trainer. The assistant does not assess medical suitability or prescribe exercises for health conditions. Discuss sensitive personal matters privately.",
+    "keywords": "beginner experience level first class",
+    "source_sha256": "263fabfd22ab81d0d0fd3ad1c20f7cb549d4674105f26c8492ed7d67ba8151f7",
+    "variants": [
+      {
+        "title": "Experience and practice level",
+        "body": "Before your first class, discuss your experience and whether the format suits you with your trainer. The assistant does not assess medical suitability or prescribe exercises for health conditions.",
+        "keywords": "beginner experience level first class",
+        "source_sha256": "83c932aee27cd14bf4b76ea3b5d3117b46f0d3f4d758527a49ac3519f5d022ef"
+      }
+    ]
+  },
+  "technical": {
+    "title": "Connection issues and emergencies",
+    "body": "If a class does not take place or is substantially interrupted because of a studio-side problem, no credit is used. If your connection drops, try rejoining and notify your trainer. Prolonged power outages, air-raid alerts and other emergencies are reasons to agree an individual transfer. This is not an automatic refund guarantee for every participant-side interruption.",
+    "keywords": "internet technical connection outage power emergency air raid",
+    "source_sha256": "57565cd3525db599301258cb1efba5547c0e480a0be980ae30c54e455f6ed2af",
+    "variants": [
+      {
+        "title": "Connection problems",
+        "body": "If your connection drops, try rejoining using the agreed link. Tell your trainer if you cannot participate. Compensation conditions for connection problems still need to be approved.",
+        "keywords": "internet connection technical problem disconnect",
+        "source_sha256": "ecfda60791ebbe87cd9838e21dfd1da9d9bb50c575f33244c8fd23fbccfdcd5d"
+      }
+    ]
+  },
+  "payment": {
+    "title": "Payment and no automatic renewal",
+    "body": "Pay for a single class or package before your first practice using the method agreed with your trainer. See Prices for the price list. Agree the cost of a 90-minute class before booking. There is no automatic renewal or payment collection. The assistant cannot accept payment.",
+    "keywords": "payment pay automatic renewal subscription ninety minutes",
+    "source_sha256": "1264487fb5f2afd5d8c12a677549fe9b435b5bea182180e12732d9b0e849aeb4"
+  },
+  "package": {
+    "title": "Package validity and activation",
+    "body": "Packages of 4 or 8 classes are valid for 35 calendar days from the first class, counting that date as day one. Choose your first class within 14 days after payment. Packages are personal; book each date separately. Your trainer maintains payment, validity and remaining-class records.",
+    "keywords": "package pass validity expiry activation thirty five fourteen days",
+    "source_sha256": "ea7cf03b7730003857f9daa16340ef36c38432b75d81f6f2f2b310f23d36a149"
+  },
+  "late-cancel": {
+    "title": "Late cancellation and no-show",
+    "body": "After the deadline, or for an unannounced no-show, the class credit is used. There is no additional monetary penalty. Cancel or notify your trainer anyway to release the place. If another participant takes it, the credit is restored after the trainer confirms the replacement. Exceptional circumstances are reviewed separately.",
+    "keywords": "late cancel cancellation no show missed penalty credit replacement",
+    "source_sha256": "e74243f5604d71153f3c5095e8c9595768c877c92807f5b8502acb6ef7511453"
+  },
+  "pause": {
+    "title": "Pausing a package",
+    "body": "Both 4-class and 8-class packages allow one pause of up to 7 calendar days. Tell your trainer before it starts. Validity is extended by the agreed number of days. Discuss prolonged illness or exceptional circumstances personally. A chat message does not automatically activate a pause.",
+    "keywords": "pause freeze suspend stop package seven days",
+    "source_sha256": "325aeb565c7ade7ce902dcfcc9ecdcb8231f3076fcf1ef812a17c116d4737f97"
+  },
+  "trainer-cancel": {
+    "title": "Class cancelled by the trainer",
+    "body": "If the trainer cancels a class, no class credit is used. Choose another date or request a refund for that cancelled class. Package validity is extended if the cancellation prevents timely use. No minimum group size is currently required.",
+    "keywords": "trainer studio cancelled class compensation minimum participants",
+    "source_sha256": "a79adba203bafbd35d9a3d0d06b7b7e89d418eef7583bcdc0638988c59f77ebc"
+  },
+  "refund": {
+    "title": "Refunding unused classes",
+    "body": "If you stop attending, ask your trainer about refunding the unused part of a valid package. Calculation: unused classes multiplied by the per-class price in the purchased package. Attended classes are not repriced at the higher single-class rate. Late cancellations counted as used are accounted for separately. The trainer processes refunds; the assistant does not transfer money.",
+    "keywords": "refund money unused balance calculation remaining return",
+    "source_sha256": "7ca7264e5061a5df6d148ceafc71d2a12a51af9b41a1d1a7f1b32fc933aa0446"
+  },
+  "lateness": {
+    "title": "Arriving late",
+    "body": "If you are more than 10 minutes late, check with your trainer before joining because the opening preparation may have finished. The chat cannot guarantee admission after a late arrival.",
+    "keywords": "late arrival ten minutes admission",
+    "source_sha256": "fc6cfdf0e5a2d05fd9ea8e3fb2c44cbcc37a0fc7058947fc7e41e35b2f863ff7"
+  }
+}

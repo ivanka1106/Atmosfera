@@ -1,0 +1,8 @@
+{% extends 'studio/base.html' %}{% block content %}
+<span class="eyebrow">Особисте листування</span><h1>{% if user.is_staff %}Звернення до студії{% else %}Зв’язок зі студією{% endif %}</h1>
+<p>Напишіть напряму, якщо відповідь помічника не вирішила питання. Студія відповість тут, а повідомлення з’явиться у вашому кабінеті. Миттєва відповідь не гарантується.</p>
+{% if user.is_staff %}<div class="tabs"><a href="?status=open">Відкриті</a><a href="?status=closed">Опрацьовані</a><a href="?status=all">Усі</a></div>{% else %}<p><a href="{% url 'assistant' %}">Спочатку запитати помічника</a> · <a href="{% url 'notifications' %}">Мої повідомлення</a></p>{% endif %}
+{% for thread in page %}<article><a href="{% url 'support_thread' thread.pk %}"><strong>{{ thread.question }}</strong></a><p class="muted">{% if user.is_staff %}{{ thread.participant.username }} · {% endif %}{{ thread.created_at|date:'d.m.Y H:i' }} · {{ thread.get_status_display }}</p></article>{% empty %}<article>Звернень поки немає.</article>{% endfor %}
+{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}&status={{ status }}">Попередня</a>{% endif %}{% if page.has_next %}<a href="?page={{ page.next_page_number }}&status={{ status }}">Наступна</a>{% endif %}
+{% if form %}<section class="card"><h2>Нове звернення</h2><p>Не надсилайте паролі, реквізити карток або медичні документи.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Надіслати студії</button></form></section>{% endif %}
+{% endblock %}

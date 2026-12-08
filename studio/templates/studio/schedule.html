@@ -1,0 +1,16 @@
+{% extends "studio/base.html" %}
+{% load i18n site_text %}
+{% block content %}
+<span class="eyebrow">Жива онлайн-практика</span><h1>Розклад і ціни</h1><p>Вівторок і четвер · 06:00 за Києвом · 60 хвилин · до 10 учасників. Додаткові практики публікуються окремими датами.</p><p><a href="{% url 'about' %}#practice">Як проходить практика</a> · <a href="#prices">Вартість</a> · <a href="{% url 'rules' %}">Правила участі</a></p><section id="classes"><h2>Найближчі заняття</h2>{% if user.is_staff %}<p class="strip">Ви переглядаєте розклад як персонал. <a href="{% url 'dashboard' %}">Керувати датами та серіями</a>. Запис клієнта створюється з його власного облікового запису.</p>{% endif %}
+<div class="grid">
+{% for session in sessions %}
+<article><small>{{ session.discipline|ui_text }} · {{ session.day|date:"d.m.Y" }}{% if session.start_time %} · {{ session.start_time|time:"H:i" }} {% translate "(Київ)" %}{% endif %}{% if session.duration_minutes %} · {{ session.duration_minutes }} {% translate "хв" %}{% endif %}</small>{% if session.booking_deadline %}<p><small>{% translate "Запис до" %} {{ session.booking_deadline|date:"d.m.Y H:i" }} {% translate "за Києвом" %}</small></p>{% endif %}<h2>{{ session.title|ui_text }}</h2>{% if session.cancellation_deadline %}<p><small>{% translate "Скасування без втрати заняття до" %} {{ session.cancellation_deadline|date:"d.m.Y H:i" }} {% translate "за Києвом" %}</small></p>{% endif %}
+<p>{% translate "Заброньовано" %} {{ session.reserved }} {% translate "з" %} {{ session.capacity }} {% translate "місць." %}</p>
+{% if user.is_staff %}<a href="{% url 'dashboard' %}">Відкрити журнал</a>{% elif session.id in mine %}
+<form method="post" action="{% url 'booking' session.pk 'cancel' %}">{% csrf_token %}<button>{% translate "Скасувати запис" %}</button></form>
+{% elif not session.booking_open %}<p>{% translate 'Самостійний запис закрито. Зверніться до студії.' %}</p>{% elif session.reserved < session.capacity %}
+{% if user.is_authenticated %}<form method="post" action="{% url 'booking' session.pk 'book' %}">{% csrf_token %}{% if policy_version %}<input type="hidden" name="policy_version" value="{{ policy_version }}">{% if session.late_window %}<p class="pill">{% translate 'Дедлайн скасування вже минув. За пізнього скасування заняття вважається використаним за правилами.' %}</p>{% endif %}<p><label><input type="checkbox" name="policy_ack" value="1" required> {% translate 'Ознайомлено з правилами запису та скасування' %}</label> · <a href="{% url 'rules' %}">{% translate 'Правила' %}</a></p>{% endif %}<button>{% translate "Забронювати" %}</button></form>
+{% else %}<a href="{% url 'login' %}">{% translate "Увійти для запису" %}</a>{% endif %}
+{% else %}<p>{% translate "Вільних місць немає." %}</p>{% endif %}
+</article>{% empty %}<p>{% translate "Нові дати ще не опубліковано. Перегляньте формат практики або напишіть студії." %}</p>{% endfor %}
+</div></section>{% include 'studio/price_cards.html' %}<p><a href="{% url 'support_inbox' %}">Поставити запитання студії</a></p>{% endblock %}

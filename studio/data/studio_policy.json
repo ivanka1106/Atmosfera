@@ -1,0 +1,298 @@
+{
+  "version": "2026-11-28",
+  "approved": true,
+  "timezone": "Europe/Kyiv",
+  "booking_closes_minutes": 30,
+  "cancel_previous_day_hour": 21,
+  "package_valid_days": 35,
+  "first_class_within_days": 14,
+  "pause_max_days": 7,
+  "pause_max_count": 1,
+  "join_before_minutes": 5,
+  "late_join_after_minutes": 10,
+  "max_group_size": 10,
+  "automatic_payment": false,
+  "automatic_refund": false,
+  "articles": [
+    {
+      "slug": "format",
+      "uk": {
+        "title": "Камерний формат",
+        "body": "Atmosfera проводить живі онлайн-заняття в групах до 10 учасників. Точна місткість, дата, час за Києвом і тривалість зазначені в розкладі. Невелика група залишає час для пояснень і зворотного зв’язку.",
+        "keywords": "камерний формат мала група місткість учасники"
+      },
+      "en": {
+        "title": "Small-group format",
+        "body": "Atmosfera offers live online classes for up to 10 participants. Each class lists its capacity, date, Kyiv time and duration. Small groups leave time for explanations and feedback.",
+        "keywords": "small group format capacity participants"
+      }
+    },
+    {
+      "slug": "booking",
+      "uk": {
+        "title": "Запис на конкретну дату",
+        "body": "Записуйтеся через власний обліковий запис. Кожна дата бронюється окремо, навіть у серії. Самостійний запис відкритий до 30 хвилин перед початком за наявності місць. Пізніший запис погоджується з студією. Підтвердження бронювання не є підтвердженням оплати.",
+        "keywords": "запис бронювання забронювати записатися дедлайн 30 хвилин"
+      },
+      "en": {
+        "title": "Booking a date",
+        "body": "Use your own account and book each date separately, including dates in a series. Self-service booking closes 30 minutes before class, subject to availability. Contact your trainer about later booking. Booking confirmation is not payment confirmation.",
+        "keywords": "book booking reserve registration deadline thirty minutes"
+      }
+    },
+    {
+      "slug": "payment",
+      "uk": {
+        "title": "Оплата та відсутність автосписань",
+        "body": "Разове заняття або пакет оплачуються до першої практики погодженим із студією способом. Прайс опублікований на сторінці «Ціни». Вартість 90-хвилинної практики погоджується до запису. Автоматичного продовження та списання коштів немає. Помічник не приймає оплату.",
+        "keywords": "оплата оплатити платіж автосписання підписка поновлення 90 хвилин"
+      },
+      "en": {
+        "title": "Payment and no automatic renewal",
+        "body": "Pay for a single class or package before your first practice using the method agreed with your trainer. See Prices for the price list. Agree the cost of a 90-minute class before booking. There is no automatic renewal or payment collection. The assistant cannot accept payment.",
+        "keywords": "payment pay automatic renewal subscription ninety minutes"
+      }
+    },
+    {
+      "slug": "package",
+      "uk": {
+        "title": "Строк і активація абонемента",
+        "body": "Пакети на 4 та 8 занять діють 35 календарних днів від першого заняття. День першого заняття є першим днем строку. Першу практику оберіть протягом 14 днів після оплати. Абонемент особистий; потрібні дати бронюються окремо. Студія веде облік оплати, строку й залишку занять.",
+        "keywords": "абонемент пакет строк термін активація 35 днів 14 днів"
+      },
+      "en": {
+        "title": "Package validity and activation",
+        "body": "Packages of 4 or 8 classes are valid for 35 calendar days from the first class, counting that date as day one. Choose your first class within 14 days after payment. Packages are personal; book each date separately. Your trainer maintains payment, validity and remaining-class records.",
+        "keywords": "package pass validity expiry activation thirty five fourteen days"
+      }
+    },
+    {
+      "slug": "cancel",
+      "uk": {
+        "title": "Своєчасне скасування",
+        "body": "Для ранкових практик скасуйте запис до 21:00 за Києвом напередодні включно. Наприклад, вівторок 06:00 можна скасувати без втрати заняття до понеділка 21:00. При своєчасному скасуванні заняття залишається в абонементі; оберіть іншу вільну дату в межах його строку.",
+        "keywords": "скасувати скасування відмінити перенести дедлайн 21 напередодні"
+      },
+      "en": {
+        "title": "Timely cancellation",
+        "body": "For morning classes, cancel by 21:00 Kyiv time on the previous day, inclusive. For example, cancel a Tuesday 06:00 class by Monday 21:00 without losing the class credit. Timely cancellation keeps the credit; choose another available date within your package validity.",
+        "keywords": "cancel cancellation deadline previous evening 21 reschedule transfer"
+      }
+    },
+    {
+      "slug": "late-cancel",
+      "uk": {
+        "title": "Пізнє скасування та неявка",
+        "body": "Після дедлайну або за відсутності без попередження заняття вважається використаним. Додаткового грошового штрафу немає. Все одно скасуйте запис або повідомте тренерку, щоб звільнити місце. Якщо його займе інший учасник, заняття повертається на баланс після підтвердження студією. Надзвичайні обставини розглядаються окремо.",
+        "keywords": "пізнє пізно скасування неявка пропуск штраф пропустив повернути місце"
+      },
+      "en": {
+        "title": "Late cancellation and no-show",
+        "body": "After the deadline, or for an unannounced no-show, the class credit is used. There is no additional monetary penalty. Cancel or notify your trainer anyway to release the place. If another participant takes it, the credit is restored after the trainer confirms the replacement. Exceptional circumstances are reviewed separately.",
+        "keywords": "late cancel cancellation no show missed penalty credit replacement"
+      }
+    },
+    {
+      "slug": "pause",
+      "uk": {
+        "title": "Пауза абонемента",
+        "body": "Для пакетів на 4 та 8 занять доступна одна пауза до 7 календарних днів. Повідомте тренерку до початку паузи. Строк продовжується на погоджену кількість днів. Тривалу хворобу та виняткові обставини обговоріть особисто. Пауза не оформлюється автоматично через чат.",
+        "keywords": "пауза заморозка призупинити зупинити абонемент сім 7 днів"
+      },
+      "en": {
+        "title": "Pausing a package",
+        "body": "Both 4-class and 8-class packages allow one pause of up to 7 calendar days. Tell your trainer before it starts. Validity is extended by the agreed number of days. Discuss prolonged illness or exceptional circumstances personally. A chat message does not automatically activate a pause.",
+        "keywords": "pause freeze suspend stop package seven days"
+      }
+    },
+    {
+      "slug": "trainer-cancel",
+      "uk": {
+        "title": "Скасування з боку студії",
+        "body": "Якщо заняття скасовує студія, воно не списується. Можна обрати іншу дату або отримати повернення оплати за скасоване заняття. Якщо через це пакет не вдається використати вчасно, його строк продовжується. Мінімальну кількість учасників для проведення не встановлено.",
+        "keywords": "студія скасувала студія скасування заняття компенсація мінімум людей"
+      },
+      "en": {
+        "title": "Class cancelled by the trainer",
+        "body": "If the trainer cancels a class, no class credit is used. Choose another date or request a refund for that cancelled class. Package validity is extended if the cancellation prevents timely use. No minimum group size is currently required.",
+        "keywords": "trainer studio cancelled class compensation minimum participants"
+      }
+    },
+    {
+      "slug": "refund",
+      "uk": {
+        "title": "Повернення невикористаної оплати",
+        "body": "Якщо ви припиняєте заняття, зверніться до студії щодо повернення невикористаної частини чинного пакета. Розрахунок: кількість невикористаних занять × ціна одного заняття у придбаному пакеті. Відвідані практики не перераховуються за дорожчим разовим тарифом. Пізні скасування, зараховані як використані, враховуються окремо. Повернення виконує студія, а не помічник.",
+        "keywords": "повернення кошти гроші невикористаний оплата залишок розрахунок"
+      },
+      "en": {
+        "title": "Refunding unused classes",
+        "body": "If you stop attending, ask your trainer about refunding the unused part of a valid package. Calculation: unused classes multiplied by the per-class price in the purchased package. Attended classes are not repriced at the higher single-class rate. Late cancellations counted as used are accounted for separately. The trainer processes refunds; the assistant does not transfer money.",
+        "keywords": "refund money unused balance calculation remaining return"
+      }
+    },
+    {
+      "slug": "joining",
+      "uk": {
+        "title": "Підключення та приватне посилання",
+        "body": "Приєднуйтеся за 5 хвилин до початку. Після бронювання відкрийте «Мої заняття» та сторінку підключення конкретного заняття. Посилання доступне записаному учаснику й персоналу. Якщо його ще не додано, зверніться до студії. Не передавайте посилання іншим. Відкриття посилання не підтверджує фактичного відвідування.",
+        "keywords": "підключення приєднатися посилання зустріч zoom відео"
+      },
+      "en": {
+        "title": "Joining and your private link",
+        "body": "Join 5 minutes before class. After booking, open My practice and the joining page for that class. The link is available to booked participants and staff. If it is missing, contact your trainer. Do not share the link. Opening it does not confirm actual attendance.",
+        "keywords": "join joining connect link meeting zoom video"
+      }
+    },
+    {
+      "slug": "lateness",
+      "uk": {
+        "title": "Запізнення",
+        "body": "Якщо запізнюєтеся більш ніж на 10 хвилин, погодьте приєднання з студією: початкова підготовка могла завершитися. Чат не може гарантувати допуск після запізнення.",
+        "keywords": "запізнення запізнився пізно приєднатися 10 хвилин"
+      },
+      "en": {
+        "title": "Arriving late",
+        "body": "If you are more than 10 minutes late, check with your trainer before joining because the opening preparation may have finished. The chat cannot guarantee admission after a late arrival.",
+        "keywords": "late arrival ten minutes admission"
+      }
+    },
+    {
+      "slug": "technical",
+      "uk": {
+        "title": "Технічні збої та надзвичайні обставини",
+        "body": "Якщо практика не відбулася або суттєво перервалася через проблему студії, заняття не списується. За втрати зв’язку спробуйте приєднатися повторно й повідомте тренерку. Тривале відключення електрики, повітряна тривога або інша надзвичайна ситуація є підставою особисто погодити перенесення. Це не автоматична обіцянка повернення коштів за кожен збій учасника.",
+        "keywords": "інтернет технічні збої зв’язок відключення електрика тривога надзвичайні"
+      },
+      "en": {
+        "title": "Connection issues and emergencies",
+        "body": "If a class does not take place or is substantially interrupted because of a studio-side problem, no credit is used. If your connection drops, try rejoining and notify your trainer. Prolonged power outages, air-raid alerts and other emergencies are reasons to agree an individual transfer. This is not an automatic refund guarantee for every participant-side interruption.",
+        "keywords": "internet technical connection outage power emergency air raid"
+      }
+    },
+    {
+      "slug": "camera",
+      "uk": {
+        "title": "Камера та звук",
+        "body": "Камера бажана для зворотного зв’язку. Розташуйте пристрій так, щоб було видно килимок і рухи. З вимкненою камерою студія не може візуально оцінювати виконання. За сторонніх звуків вимикайте мікрофон.",
+        "keywords": "камера відеокамера мікрофон звук бачити"
+      },
+      "en": {
+        "title": "Camera and sound",
+        "body": "A camera is recommended for feedback. Position your device so the mat and your movements can be seen. With the camera off, your trainer cannot visually assess execution. Mute your microphone when there is background noise.",
+        "keywords": "camera microphone sound video see movements"
+      }
+    },
+    {
+      "slug": "recording",
+      "uk": {
+        "title": "Приватність і відеозапис",
+        "body": "За замовчуванням заняття не записуються. Записування або поширення зображення чи голосу інших учасників потребує попереднього погодження. Не розраховуйте на запис як заміну пропущеній живій практиці.",
+        "keywords": "відеозапис записування запис переглянути повтор голос"
+      },
+      "en": {
+        "title": "Privacy and recordings",
+        "body": "Classes are not recorded by default. Recording or sharing other participants’ images or voices requires prior agreement. Do not rely on a replay as a replacement for missed live practice.",
+        "keywords": "record recording replay sharing voice image"
+      }
+    },
+    {
+      "slug": "preparation",
+      "uk": {
+        "title": "Підготовка до заняття",
+        "body": "Підготуйте килимок, вільний простір і стійко встановлений пристрій з інтернетом, звуком і камерою. Перевірте підключення перед початком. Додаткове обладнання уточніть у студії.",
+        "keywords": "підготовка підготувати обладнання килимок інвентар потрібно"
+      },
+      "en": {
+        "title": "Preparing for class",
+        "body": "Prepare a mat, a clear space and a stable device with internet, sound and a camera. Check your connection before starting. Ask your trainer about extra equipment.",
+        "keywords": "prepare preparation equipment mat need bring"
+      }
+    },
+    {
+      "slug": "levels",
+      "uk": {
+        "title": "Перше заняття та рівень",
+        "body": "Перед першою практикою обговоріть із студією свій досвід і відповідність формату. Помічник не оцінює медичну придатність і не призначає вправи за станом здоров’я. Чутливі особисті питання обговорюйте приватно.",
+        "keywords": "новачок рівень досвід початківець перше заняття"
+      },
+      "en": {
+        "title": "First class and experience",
+        "body": "Before your first practice, discuss your experience and whether the format suits you with your trainer. The assistant does not assess medical suitability or prescribe exercises for health conditions. Discuss sensitive personal matters privately.",
+        "keywords": "beginner experience level first class"
+      }
+    },
+    {
+      "slug": "support",
+      "uk": {
+        "title": "Звернення до студії",
+        "body": "Якщо відповідь помічника не вирішила питання, натисніть «Надіслати запитання студії» або відкрийте «Написати студії напряму». Звернення зберігається на сайті. Студія відповідає у приватному листуванні, а сповіщення з’являється у розділі «Повідомлення». Можна продовжити розмову у тому самому зверненні. Питання оплати, паузи, повернення та виняткових обставин опрацьовує студія. Миттєва відповідь і доставка в месенджери не гарантуються.",
+        "keywords": "контакт підтримка звернення написати студія зв’язок"
+      },
+      "en": {
+        "title": "Contacting the trainer",
+        "body": "After an assistant answer, select Save question for trainer to create a website support request. The trainer handles payment, pause, refund and exceptional-case requests. Immediate responses and messenger delivery are not guaranteed.",
+        "keywords": "contact support trainer help request message"
+      }
+    },
+    {
+      "slug": "account",
+      "uk": {
+        "title": "Реєстрація та особистий доступ",
+        "body": "Створіть власний обліковий запис через «Зареєструватися». Використовуйте своє ім’я користувача й пароль. Не передавайте пароль або платіжні дані в чат. Помічник показує лише бронювання поточного облікового запису; обліковий запис студії не є акаунтом клієнта.",
+        "keywords": "реєстрація зареєструватися пароль логін акаунт приватність"
+      },
+      "en": {
+        "title": "Registration and private access",
+        "body": "Create your own account using Register and sign in with your username and password. Do not send passwords or payment details in chat. The assistant shows only bookings for the signed-in account; a trainer account is not a client account.",
+        "keywords": "register registration login account password privacy"
+      }
+    },
+    {
+      "slug": "notifications",
+      "uk": {
+        "title": "Підтвердження та повідомлення",
+        "body": "Після успішного бронювання або скасування сайт показує підтвердження. Історія доступна у «Мої заняття» → «Повідомлення». Там також з’являються повідомлення про скасування заняття студією та відповіді у приватному листуванні. Email, Telegram, WhatsApp і фонові нагадування не підключені.",
+        "keywords": "повідомлення підтвердження лист email телеграм whatsapp нагадування"
+      },
+      "en": {
+        "title": "Confirmations and notifications",
+        "body": "The website confirms a successful booking or cancellation. Open Notifications for the history, including a class cancelled by the trainer. Email, Telegram, WhatsApp and background reminders are not connected.",
+        "keywords": "notifications confirmation email telegram whatsapp reminder"
+      }
+    },
+    {
+      "slug": "series",
+      "uk": {
+        "title": "Серія занять і окремі дати",
+        "body": "Повторюваний розклад створює окремі дати занять. Він не записує учасника на всю серію автоматично. Оберіть і забронюйте потрібні дати. Для аналітики кожна дата є окремим заняттям.",
+        "keywords": "серія дати автоматично повторюваний усі"
+      },
+      "en": {
+        "title": "Recurring series and individual dates",
+        "body": "A recurring schedule creates individual class dates. It does not book the whole series automatically. Choose and book the dates you need. Each date is a separate class for analytics.",
+        "keywords": "series dates recurring automatic all"
+      }
+    },
+    {
+      "slug": "time",
+      "uk": {
+        "title": "Часовий пояс і тривалість",
+        "body": "Час занять і дедлайни зазначаються за Києвом (Europe/Kyiv). Перевірте різницю з місцевим часом, особливо під час переходу на літній або зимовий час. Тривалість конкретної практики вказана в розкладі. Автоматичного перерахунку на часовий пояс учасника поки немає.",
+        "keywords": "час пояс київ тривалість година хвилини"
+      },
+      "en": {
+        "title": "Time zone and duration",
+        "body": "Class times and deadlines use Europe/Kyiv. Check the difference from your local time, especially around daylight-saving changes. Each class lists its duration. Automatic conversion to the participant’s time zone is not available.",
+        "keywords": "time timezone kyiv duration daylight saving minutes"
+      }
+    }
+  ],
+  "retired_slugs": [
+    "payment-draft",
+    "cancellation-draft",
+    "pause-draft",
+    "late-draft",
+    "refund-draft"
+  ]
+}

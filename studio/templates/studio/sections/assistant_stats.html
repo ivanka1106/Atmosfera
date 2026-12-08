@@ -1,0 +1,6 @@
+
+<h2>Аналітика помічника</h2>
+<div class="grid"><article><strong>{{ total }}</strong><br>Запитань</article><article><strong>{{ published }}</strong><br>Матеріалів довідки</article><article><strong>{{ open_requests }}</strong><br>Відкритих звернень</article><article><strong>{{ latency|floatformat:0|default:'—' }} мс</strong><br>Середній час формування відповіді</article></div>
+<h2>Способи відповіді</h2><table><tr><th>Режим</th><th>Кількість</th></tr>{% for row in modes %}<tr><td>{% if row.mode == 'retrieval' %}Знайдені матеріали довідки{% elif row.mode == 'rag' %}RAG з мовною моделлю{% elif row.mode == 'schedule' %}Поточний розклад{% elif row.mode == 'bookings' %}Власні бронювання{% else %}Потрібне уточнення{% endif %}</td><td>{{ row.count }}</td></tr>{% endfor %}</table>
+<p>Ці лічильники не є оцінкою правильності відповідей або впливу на відвідування. У журналі подій не зберігається текст запитання. Текст явно збережених звернень доступний персоналу в листуванні нижче.</p>
+
