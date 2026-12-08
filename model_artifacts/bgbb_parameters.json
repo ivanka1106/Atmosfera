@@ -1,0 +1,24 @@
+{
+  "model": "BG/BB",
+  "params": [
+    1.9699793938853079,
+    3.062729737780251,
+    1.1012534611319829,
+    14.93524223176531
+  ],
+  "parameter_order": [
+    "alpha",
+    "beta",
+    "gamma",
+    "delta"
+  ],
+  "trained_on": "synthetic cohort only",
+  "training_seed": 20261122,
+  "training_weeks": 20,
+  "time_convention": "dropout at beginning of opportunity",
+  "output": "active weeks, not number of visits",
+  "min_recommended_history": 8,
+  "implementation": "pymc-marketing",
+  "library_version": "1.2.0",
+  "estimator": "MAP with explicit HalfFlat priors"
+}

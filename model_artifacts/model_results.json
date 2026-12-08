@@ -1,0 +1,660 @@
+{
+  "model": "BG/BB",
+  "version": "1.0",
+  "seed": 20261122,
+  "synthetic": true,
+  "design": {
+    "studios": 40,
+    "participants": 400,
+    "weeks": 32,
+    "acquisition": "initial visit before week 1, excluded from repeat sequence",
+    "fit_weeks": "1-20 only",
+    "validation_weeks": "21-24",
+    "test_weeks": "25-32, two fixed four-week origins",
+    "fitted_parameters_frozen": true,
+    "no_hyperparameter_selection_on_test": true,
+    "weekly_definition": "at least one visit in a fully observed available week; every generated week available",
+    "no_capacity_or_payment_simulation": true
+  },
+  "generator_params": [
+    2.0,
+    3.0,
+    1.2,
+    18.0
+  ],
+  "fit": {
+    "best": {
+      "params": [
+        1.969979294720679,
+        3.0627281900110415,
+        1.1012465278273844,
+        14.93512384518616
+      ],
+      "negative_log_likelihood": 3446.968679848787,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 13,
+      "boundary": false
+    },
+    "runs": [
+      {
+        "params": [
+          1.969906362916724,
+          3.0626359344494856,
+          1.1013293851603643,
+          14.936824753345366
+        ],
+        "negative_log_likelihood": 3446.9686798915304,
+        "converged": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 14,
+        "boundary": false
+      },
+      {
+        "params": [
+          1.9699755750415702,
+          3.0627256806277523,
+          1.1012543192901467,
+          14.935227004018504
+        ],
+        "negative_log_likelihood": 3446.9686798497287,
+        "converged": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 14,
+        "boundary": false
+      },
+      {
+        "params": [
+          1.96997797740674,
+          3.062727212527786,
+          1.101274232073587,
+          14.935621477953532
+        ],
+        "negative_log_likelihood": 3446.968679850454,
+        "converged": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 21,
+        "boundary": false
+      },
+      {
+        "params": [
+          1.9699734690477582,
+          3.062721536506853,
+          1.1012572550094644,
+          14.935316976974885
+        ],
+        "negative_log_likelihood": 3446.9686798492116,
+        "converged": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 17,
+        "boundary": false
+      },
+      {
+        "params": [
+          1.969979294720679,
+          3.0627281900110415,
+          1.1012465278273844,
+          14.93512384518616
+        ],
+        "negative_log_likelihood": 3446.968679848787,
+        "converged": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 13,
+        "boundary": false
+      }
+    ],
+    "customers": 400,
+    "patterns": 130,
+    "parameter_order": [
+      "alpha",
+      "beta",
+      "gamma",
+      "delta"
+    ],
+    "bounds_log": [
+      -5,
+      8
+    ],
+    "method": "multistart maximum likelihood, L-BFGS-B"
+  },
+  "validation": {
+    "BG/BB": {
+      "mae": 0.42084147542508105,
+      "rmse": 0.7293930401778728,
+      "brier": 0.0899873059780133,
+      "logloss": 0.28661541928770845,
+      "predicted_total": 229.34663550501284,
+      "actual_total": 228
+    },
+    "Beta-Bernoulli": {
+      "mae": 0.735,
+      "rmse": 0.9507717613332657,
+      "brier": 0.11337293388429752,
+      "logloss": 0.36437697928481944,
+      "predicted_total": 410.72727272727275,
+      "actual_total": 228
+    },
+    "Recent-4": {
+      "mae": 0.4525,
+      "rmse": 0.9096702699330126,
+      "brier": 0.10859375,
+      "logloss": 1.1577552846970915,
+      "predicted_total": 265.0,
+      "actual_total": 228
+    },
+    "Zero": {
+      "mae": 0.57,
+      "rmse": 1.1704699910719625,
+      "brier": 0.1425,
+      "logloss": 3.9374205090198178,
+      "predicted_total": 0.0,
+      "actual_total": 228
+    }
+  },
+  "test": {
+    "BG/BB": {
+      "mae": 0.3250985750335004,
+      "rmse": 0.6304278381428569,
+      "brier": 0.06892604216765404,
+      "logloss": 0.2114361327853433,
+      "predicted_total": 378.5649349558519,
+      "actual_total": 361
+    },
+    "Beta-Bernoulli": {
+      "mae": 0.6947628205128206,
+      "rmse": 0.9134098680842796,
+      "brier": 0.0964417241946088,
+      "logloss": 0.32064195139018076,
+      "predicted_total": 739.9487179487179,
+      "actual_total": 361
+    },
+    "Recent-4": {
+      "mae": 0.3175,
+      "rmse": 0.7615773105863908,
+      "brier": 0.080546875,
+      "logloss": 0.7074072249052682,
+      "predicted_total": 421.0,
+      "actual_total": 361
+    },
+    "Zero": {
+      "mae": 0.45125,
+      "rmse": 1.0470195795685961,
+      "brier": 0.1128125,
+      "logloss": 3.117124569640689,
+      "predicted_total": 0.0,
+      "actual_total": 361
+    }
+  },
+  "confidence": [
+    {
+      "comparison": "BG/BB minus Beta-Bernoulli",
+      "mae_difference": -0.36966424547932014,
+      "ci95": [
+        -0.4233704057888753,
+        -0.31768773864705196
+      ],
+      "resamples": 2000,
+      "cluster": "synthetic studio"
+    },
+    {
+      "comparison": "BG/BB minus Recent-4",
+      "mae_difference": 0.007598575033500389,
+      "ci95": [
+        -0.023573932045226544,
+        0.03725008719213262
+      ],
+      "resamples": 2000,
+      "cluster": "synthetic studio"
+    }
+  ],
+  "calibration": [
+    {
+      "left": 0,
+      "right": 0.1,
+      "n": 2115,
+      "predicted": 0.008862419045814616,
+      "observed": 0.006146572104018913
+    },
+    {
+      "left": 0.1,
+      "right": 0.25,
+      "n": 415,
+      "predicted": 0.17382467282548134,
+      "observed": 0.14457831325301204
+    },
+    {
+      "left": 0.25,
+      "right": 0.5,
+      "n": 490,
+      "predicted": 0.3624075057289368,
+      "observed": 0.3795918367346939
+    },
+    {
+      "left": 0.5,
+      "right": 0.75,
+      "n": 172,
+      "predicted": 0.600856973907349,
+      "observed": 0.5523255813953488
+    },
+    {
+      "left": 0.75,
+      "right": 1,
+      "n": 8,
+      "predicted": 0.8445752665170205,
+      "observed": 0.875
+    }
+  ],
+  "replications": [
+    {
+      "seed": 20261123,
+      "metrics": {
+        "BG/BB": {
+          "mae": 0.3333320136621501,
+          "rmse": 0.6371230445063034,
+          "brier": 0.07621625630055068,
+          "logloss": 0.23034955568347987,
+          "predicted_total": 391.0593201184373,
+          "actual_total": 413
+        },
+        "Beta-Bernoulli": {
+          "mae": 0.7025192307692307,
+          "rmse": 0.8975133849331287,
+          "brier": 0.10136126725838263,
+          "logloss": 0.33456340669728346,
+          "predicted_total": 772.4102564102565,
+          "actual_total": 413
+        },
+        "Recent-4": {
+          "mae": 0.35125,
+          "rmse": 0.7897784499465658,
+          "brier": 0.09,
+          "logloss": 0.8336684205944974,
+          "predicted_total": 432.0,
+          "actual_total": 413
+        },
+        "Zero": {
+          "mae": 0.51625,
+          "rmse": 1.1174748319313506,
+          "brier": 0.1290625,
+          "logloss": 3.5661286627745277,
+          "predicted_total": 0.0,
+          "actual_total": 413
+        }
+      }
+    },
+    {
+      "seed": 20261124,
+      "metrics": {
+        "BG/BB": {
+          "mae": 0.3512659906543568,
+          "rmse": 0.6684930139611229,
+          "brier": 0.07610207614155158,
+          "logloss": 0.24018935372551467,
+          "predicted_total": 411.86095007204165,
+          "actual_total": 418
+        },
+        "Beta-Bernoulli": {
+          "mae": 0.699,
+          "rmse": 0.9134839853292401,
+          "brier": 0.10027831196581197,
+          "logloss": 0.33185052067218307,
+          "predicted_total": 768.2666666666667,
+          "actual_total": 418
+        },
+        "Recent-4": {
+          "mae": 0.3525,
+          "rmse": 0.8031189202104505,
+          "brier": 0.0884375,
+          "logloss": 0.9468086703302603,
+          "predicted_total": 458.0,
+          "actual_total": 418
+        },
+        "Zero": {
+          "mae": 0.5225,
+          "rmse": 1.1489125293076057,
+          "brier": 0.130625,
+          "logloss": 3.6093021332681667,
+          "predicted_total": 0.0,
+          "actual_total": 418
+        }
+      }
+    },
+    {
+      "seed": 20261125,
+      "metrics": {
+        "BG/BB": {
+          "mae": 0.34125495545973794,
+          "rmse": 0.6495168411641269,
+          "brier": 0.07901524130942994,
+          "logloss": 0.23343732469479608,
+          "predicted_total": 427.9606443229265,
+          "actual_total": 464
+        },
+        "Beta-Bernoulli": {
+          "mae": 0.6939615384615385,
+          "rmse": 0.8815179887540817,
+          "brier": 0.10122337278106511,
+          "logloss": 0.33397690093226073,
+          "predicted_total": 797.2615384615384,
+          "actual_total": 464
+        },
+        "Recent-4": {
+          "mae": 0.3825,
+          "rmse": 0.8170067319184096,
+          "brier": 0.094375,
+          "logloss": 0.8358400480871684,
+          "predicted_total": 490.0,
+          "actual_total": 464
+        },
+        "Zero": {
+          "mae": 0.58,
+          "rmse": 1.2155245781143218,
+          "brier": 0.145,
+          "logloss": 4.00649806180964,
+          "predicted_total": 0.0,
+          "actual_total": 464
+        }
+      }
+    },
+    {
+      "seed": 20261126,
+      "metrics": {
+        "BG/BB": {
+          "mae": 0.3279742399479748,
+          "rmse": 0.6163547635054717,
+          "brier": 0.07929473402858012,
+          "logloss": 0.24165804805202457,
+          "predicted_total": 423.1879884327993,
+          "actual_total": 450
+        },
+        "Beta-Bernoulli": {
+          "mae": 0.6513846153846155,
+          "rmse": 0.8315320176541358,
+          "brier": 0.09884034352399737,
+          "logloss": 0.32938290994638797,
+          "predicted_total": 770.5538461538462,
+          "actual_total": 450
+        },
+        "Recent-4": {
+          "mae": 0.3525,
+          "rmse": 0.758287544405155,
+          "brier": 0.0915625,
+          "logloss": 0.8936533066515235,
+          "predicted_total": 468.0,
+          "actual_total": 450
+        },
+        "Zero": {
+          "mae": 0.5625,
+          "rmse": 1.1661903789690602,
+          "brier": 0.140625,
+          "logloss": 3.885612344427452,
+          "predicted_total": 0.0,
+          "actual_total": 450
+        }
+      }
+    },
+    {
+      "seed": 20261127,
+      "metrics": {
+        "BG/BB": {
+          "mae": 0.3876965789587089,
+          "rmse": 0.7103959986709105,
+          "brier": 0.08637602572021297,
+          "logloss": 0.2571578909538166,
+          "predicted_total": 439.97864554969624,
+          "actual_total": 465
+        },
+        "Beta-Bernoulli": {
+          "mae": 0.7537756410256411,
+          "rmse": 0.969363866183622,
+          "brier": 0.1136510190664037,
+          "logloss": 0.36381178449089063,
+          "predicted_total": 827.8871794871795,
+          "actual_total": 465
+        },
+        "Recent-4": {
+          "mae": 0.38625,
+          "rmse": 0.8314144574157946,
+          "brier": 0.098125,
+          "logloss": 0.97976866075001,
+          "predicted_total": 506.0,
+          "actual_total": 465
+        },
+        "Zero": {
+          "mae": 0.58125,
+          "rmse": 1.2026013470805694,
+          "brier": 0.1453125,
+          "logloss": 4.015132755908367,
+          "predicted_total": 0.0,
+          "actual_total": 465
+        }
+      }
+    }
+  ],
+  "stress": {
+    "description": "Every third participant can pause weeks17-24 and return; violates absorbing dropout.",
+    "all": {
+      "BG/BB": {
+        "mae": 0.6794212482395986,
+        "rmse": 1.1283482742565532,
+        "brier": 0.16493211954293233,
+        "logloss": 0.6192568822012138,
+        "predicted_total": 430.996162057295,
+        "actual_total": 731
+      },
+      "Beta-Bernoulli": {
+        "mae": 0.7727115384615385,
+        "rmse": 1.0058253567382984,
+        "brier": 0.14862091551610784,
+        "logloss": 0.4522500345438074,
+        "predicted_total": 851.6307692307693,
+        "actual_total": 731
+      },
+      "Recent-4": {
+        "mae": 0.71125,
+        "rmse": 1.220143434191243,
+        "brier": 0.1784375,
+        "logloss": 3.146582755012069,
+        "predicted_total": 536.0,
+        "actual_total": 731
+      },
+      "Zero": {
+        "mae": 0.91375,
+        "rmse": 1.5128615270407269,
+        "brier": 0.2284375,
+        "logloss": 6.311961386169927,
+        "predicted_total": 0.0,
+        "actual_total": 731
+      }
+    },
+    "temporary_pause_only": {
+      "BG/BB": {
+        "mae": 1.3060925654921631,
+        "rmse": 1.7003557583476097,
+        "brier": 0.34041939081068084,
+        "logloss": 1.361091641903004,
+        "predicted_total": 161.14949076289298,
+        "actual_total": 482
+      },
+      "Beta-Bernoulli": {
+        "mae": 0.86601607347876,
+        "rmse": 1.1216285372282317,
+        "brier": 0.2381430863434308,
+        "logloss": 0.6727462841333546,
+        "predicted_total": 331.77435897435896,
+        "actual_total": 482
+      },
+      "Recent-4": {
+        "mae": 1.3656716417910448,
+        "rmse": 1.7746136850997412,
+        "brier": 0.35634328358208955,
+        "logloss": 7.597050865520372,
+        "predicted_total": 244.0,
+        "actual_total": 482
+      },
+      "Zero": {
+        "mae": 1.7985074626865671,
+        "rmse": 2.1544816185746676,
+        "brier": 0.4496268656716418,
+        "logloss": 12.423649419661903,
+        "predicted_total": 0.0,
+        "actual_total": 482
+      }
+    }
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "examples": [
+    {
+      "case": "regular",
+      "observed_weeks": 24,
+      "active_weeks": 18,
+      "history": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "p_alive_next": 0.972493847030396,
+      "p_active_week": [
+        0.6689242468913097,
+        0.6509730855782419,
+        0.6339192380685463,
+        0.6176980429771709
+      ],
+      "expected_active_weeks": 2.571514613515269,
+      "p_any_next_horizon": 0.948266091788128
+    },
+    {
+      "case": "stopped",
+      "observed_weeks": 24,
+      "active_weeks": 9,
+      "history": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "p_alive_next": 0.0023040975478427965,
+      "p_active_week": [
+        0.0008706009388254377,
+        0.0008472376088747099,
+        0.0008250421275156088,
+        0.0008039303383391033
+      ],
+      "expected_active_weeks": 0.0033468110135548594,
+      "p_any_next_horizon": 0.0018709943089524426
+    },
+    {
+      "case": "pause_return",
+      "observed_weeks": 24,
+      "active_weeks": 12,
+      "history": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "p_alive_next": 0.972493847030396,
+      "p_active_week": [
+        0.46794529633181237,
+        0.45538757916251893,
+        0.44345757697825255,
+        0.43211005597095503
+      ],
+      "expected_active_weeks": 1.798900508443539,
+      "p_any_next_horizon": 0.8712177032099849
+    },
+    {
+      "case": "new",
+      "observed_weeks": 2,
+      "active_weeks": 1,
+      "history": [
+        1,
+        0
+      ],
+      "p_alive_next": 0.8264445334686831,
+      "p_active_week": [
+        0.3490153910092158,
+        0.3288249881132905,
+        0.3107519853846924,
+        0.2944842291676152
+      ],
+      "expected_active_weeks": 1.2830765936748139,
+      "p_any_next_horizon": 0.6538651410055139
+    }
+  ],
+  "checks": {
+    "independent_loglikelihood_match": 1.8189894035458565e-12,
+    "all_5_starts_converged": true,
+    "predictive_80_interval_coverage": 0.97875,
+    "interval_method": "Exact count distribution with fitted parameters fixed; excludes parameter uncertainty; discrete interval may overcover.",
+    "test_customer_origins": 800,
+    "test_weekly_outcomes": 3200,
+    "tests_passed": 55
+  },
+  "integration": "Staff-only weekly CSV upload, forecast HTML and JSON, current code tested 55 tests."
+}

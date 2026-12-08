@@ -1,0 +1,14 @@
+Creating test database for alias 'default'...
+..................................................................Local RAG rejected: expected answer and sources fields only.
+..Local RAG rejected: incomplete generation (done_reason=length).
+.Local RAG rejected: empty answer or invalid source identifiers.
+.............................................Local RAG rejected: empty answer or invalid source identifiers.
+Local RAG failed: TimeoutError.
+...............................................
+----------------------------------------------------------------------
+Ran 161 tests in 83.372s
+
+OK
+Destroying test database for alias 'default'...
+Found 161 test(s).
+System check identified no issues (0 silenced).

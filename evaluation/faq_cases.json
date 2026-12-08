@@ -1,0 +1,63 @@
+[
+  {
+    "question": "Як скасувати запис?",
+    "source": "cancel"
+  },
+  {
+    "question": "Як забронювати заняття?",
+    "source": "booking"
+  },
+  {
+    "question": "Як зареєструватися?",
+    "source": "account"
+  },
+  {
+    "question": "Де знайти повідомлення про запис?",
+    "source": "notifications"
+  },
+  {
+    "question": "Як підключитися до відеозаняття?",
+    "source": "joining"
+  },
+  {
+    "question": "Як підготувати килимок та обладнання?",
+    "source": "preparation"
+  },
+  {
+    "question": "Як розташувати камеру?",
+    "source": "camera"
+  },
+  {
+    "question": "Який камерний формат групи?",
+    "source": "format"
+  },
+  {
+    "question": "Чи буде відеозапис заняття?",
+    "source": "recording"
+  },
+  {
+    "question": "Як написати звернення тренерці?",
+    "source": "support"
+  },
+  {
+    "question": "Чи підходить формат початківцю?",
+    "source": "levels"
+  },
+  {
+    "question": "Що робити, якщо зник інтернет?",
+    "source": "technical"
+  },
+  {
+    "question": "Скільки коштує абонемент?",
+    "source": "prices"
+  },
+  {
+    "question": "Чи є заморозка абонемента?",
+    "source": "prices",
+    "note": "Updated with the published price source: it explicitly states that pause conditions are not approved. No pause duration may be invented."
+  },
+  {
+    "question": "Який штраф за скасування після 20:00?",
+    "source": "cancel"
+  }
+]

@@ -1,0 +1,743 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(Київ)"
+msgstr "(Kyiv time)"
+
+msgid "(Київ) ·"
+msgstr "(Kyiv time) ·"
+
+msgid "4 заняття"
+msgstr "4 classes"
+
+msgid "8 занять"
+msgstr "8 classes"
+
+msgid "Atmosfera Yoga Online · Жива практика у камерній групі"
+msgstr "Atmosfera Yoga Online · Live practice in a small group"
+
+msgid "· оновлено"
+msgstr "· updated"
+
+msgid "Іванна Пабат"
+msgstr "Ivanna Pabat"
+
+msgid "Історичне"
+msgstr "Historical"
+
+msgid "Історія скасувань"
+msgstr "Cancellation history"
+
+msgid "Адмінпанель"
+msgstr "Administration"
+
+msgid "Активні тижні"
+msgstr "Active weeks"
+
+msgid "Аналітика"
+msgstr "Analytics"
+
+msgid "Аналітика помічника"
+msgstr "Assistant analytics"
+
+msgid "Анкету збережено."
+msgstr "Profile saved."
+
+msgid "База знань"
+msgstr "Knowledge base"
+
+msgid "Без сигналу за поточними правилами"
+msgstr "No alert under current rules"
+
+msgid "Ваш запис підтверджено"
+msgstr "Your booking is confirmed"
+
+msgid "Ваш запис скасовано"
+msgstr "Your booking is cancelled"
+
+msgid "Ваше запитання"
+msgstr "Your question"
+
+msgid "Ваші майбутні підтверджені записи:"
+msgstr "Your upcoming confirmed bookings:"
+
+msgid "Введіть запитання довжиною до 500 символів."
+msgstr "Enter a question of up to 500 characters."
+
+msgid "Ви вже записані."
+msgstr "You have already booked this class."
+
+msgid "Ви увійшли як тренер. «Мої бронювання» показує записи цього облікового запису."
+msgstr "You are logged in as a trainer. “My bookings” shows bookings belonging to this account."
+
+msgid "Ви увійшли як тренер. Бронювання на цій сторінці створюється для вашого облікового запису."
+msgstr "You are signed in as a trainer. Bookings on this page belong to your own account."
+
+msgid "Ви:"
+msgstr "You:"
+
+msgid "Вийти"
+msgstr "Log out"
+
+msgid "Власний обліковий запис, вибір конкретної дати й підтвердження на сайті. Фактичну участь після заняття підтверджує тренерка."
+msgstr "Use your own account, choose a date and receive confirmation on the website. Your trainer confirms actual attendance after class."
+
+msgid "Враховано як використане"
+msgstr "Recorded as used"
+
+msgid "Вхід до Atmosfera"
+msgstr "Log in to Atmosfera"
+
+msgid "Відвідано"
+msgstr "Attended"
+
+msgid "Відвідування / місця"
+msgstr "Attendance / places"
+
+msgid "Відгук збережено."
+msgstr "Feedback saved."
+
+msgid "Відгук учасника"
+msgstr "Participant feedback"
+
+msgid "Відгук і відповідь тренерки"
+msgstr "Feedback and trainer response"
+
+msgid "Відповідь мовної моделі за знайденими матеріалами. Перевірте першоджерела нижче."
+msgstr "Model-generated answer based on retrieved documents. Check the sources below."
+
+msgid "Відповідь тренерки"
+msgstr "Trainer response"
+
+msgid "Візити за 28 днів"
+msgstr "Visits in 28 days"
+
+msgid "Вільних місць немає."
+msgstr "No places available."
+
+msgid "Генеративний режим доступний. Щоб отримати відповідь мовної моделі за джерелами, позначте відповідний пункт у формі нижче."
+msgstr "Generative mode is available. To request a model-generated answer based on sources, select the option in the form below."
+
+msgid "Генеративну відповідь не отримано. Нижче — знайдені джерела довідки; це резервний пошук."
+msgstr "No valid generated answer was received. The help articles below are fallback search results."
+
+msgid "Генерація недоступна або відповідь не пройшла перевірку. Показано текст довідки."
+msgstr "Generation is unavailable or the answer failed validation. Showing the help article instead."
+
+msgid "Дата зрізу"
+msgstr "Analysis date"
+
+msgid "Дедлайн скасування вже минув. За пізнього скасування заняття вважається використаним за правилами."
+msgstr "The cancellation deadline has passed. A late cancellation uses the class credit under the guidelines."
+
+msgid "Демонстраційне середовище · синтетичні дані"
+msgstr "Demo environment · synthetic data"
+
+msgid "Джерела:"
+msgstr "Sources:"
+
+msgid "Джерело:"
+msgstr "Source:"
+
+msgid "Джерело: довідка"
+msgstr "Source: help article"
+
+msgid "Для першого заняття підготуйте килимок, вільний простір і пристрій зі звуком та камерою. Додаткове обладнання уточніть у тренерки."
+msgstr "Prepare a mat, a clear space and a device with sound and a camera. Ask your trainer about any additional equipment."
+
+msgid "Для практики тривалістю 90 хвилин вартість уточнюйте у тренерки."
+msgstr "Please ask the trainer about the price of a 90-minute practice."
+
+msgid "Днів без візиту"
+msgstr "Days since last visit"
+
+msgid "До 10 учасників"
+msgstr "Up to 10 participants"
+
+msgid "До панелі тренера"
+msgstr "Back to trainer dashboard"
+
+msgid "Довідка та правила"
+msgstr "Help and guidelines"
+
+msgid "Довідка і правила"
+msgstr "Help and guidelines"
+
+msgid "Досвід практики"
+msgstr "Practice experience"
+
+msgid "Жива онлайн-практика"
+msgstr "Live online practice"
+
+msgid "Живі заняття, невелика група й контакт із тренеркою. Ви обираєте зручну дату та долучаєтеся онлайн."
+msgstr "Live classes, a small group and direct contact with your trainer. Choose a date and join online."
+
+msgid "За заняття"
+msgstr "Per class"
+
+msgid "Забагато запитань. Спробуйте через хвилину."
+msgstr "Too many questions. Please try again in a minute."
+
+msgid "Заброньовано"
+msgstr "Booked"
+
+msgid "Забронювати"
+msgstr "Book a place"
+
+msgid "Завершення та час для запитань."
+msgstr "A closing practice and time for questions."
+
+msgid "Заняття"
+msgstr "Class"
+
+msgid "Заняття з йоги та підтримка регулярної практики. Перед першим заняттям можна обговорити досвід і організаційні питання."
+msgstr "Yoga classes and support for a regular practice. Discuss your experience and practical questions before your first class."
+
+msgid "Заняття повернуто"
+msgstr "Class credit restored"
+
+msgid "Запис до"
+msgstr "Book by"
+
+msgid "Запис підтверджено"
+msgstr "Booking confirmed"
+
+msgid "Записів поки немає."
+msgstr "You have no bookings yet."
+
+msgid "Запитайте про запис, скасування або правила сайту. Розклад і власні бронювання перевіряються за поточною базою."
+msgstr "Ask about booking, cancellation or website rules. The schedule and your bookings are checked against the current database."
+
+msgid "Запитати"
+msgstr "Ask"
+
+msgid "Запланованих занять немає."
+msgstr "No scheduled classes."
+
+msgid "Заплановано"
+msgstr "Scheduled"
+
+msgid "Заплановані заняття"
+msgstr "Scheduled classes"
+
+msgid "Заповненість"
+msgstr "Occupancy"
+
+msgid "Зараз працює пошук довідки. Для генеративного RAG тренер має налаштувати доступ до мовної моделі."
+msgstr "Help search is available. Generative RAG requires the trainer to configure access to a language model."
+
+msgid "Зареєструватися"
+msgstr "Sign up"
+
+msgid "Затверджені правила"
+msgstr "Approved guidelines"
+
+msgid "Затверджені правила ще не застосовані. Тренерці потрібно виконати команду оновлення."
+msgstr "The approved rules have not been applied yet. The trainer needs to run the update command."
+
+msgid "Зберегти"
+msgstr "Save"
+
+msgid "Зберегти анкету"
+msgstr "Save profile"
+
+msgid "Зберегти запитання для тренера"
+msgstr "Save question for the trainer"
+
+msgid "Зберегти рішення"
+msgstr "Save decision"
+
+msgid "Звернення вже збережено. Зачекайте перед новим зверненням."
+msgstr "Your request has been saved. Please wait before sending another."
+
+msgid "Звернення збережено для тренера. Автоматична відповідь у реальному часі не передбачена."
+msgstr "Your question has been saved for the trainer. An immediate reply is not available."
+
+msgid "Звернення клієнтів"
+msgstr "Client requests"
+
+msgid "Зворотний зв’язок"
+msgstr "Feedback"
+
+msgid "Зворотний зв’язок збережено."
+msgstr "Trainer feedback saved."
+
+msgid "Зміна частоти, %"
+msgstr "Frequency change, %"
+
+msgid "Змінити"
+msgstr "Switch"
+
+msgid "Знайдено такі матеріали довідки:"
+msgstr "The following help articles were found:"
+
+msgid "Зрозумілий запис"
+msgstr "Simple booking"
+
+msgid "Зручний час"
+msgstr "Preferred time"
+
+msgid "Йога"
+msgstr "Yoga"
+
+msgid "Йога у камерній групі з увагою тренерки. Обирайте дату, практикуйте у своєму просторі та знаходьте власний ритм."
+msgstr "Yoga in a small group with personal guidance. Choose a class, practise in your own space and find your rhythm."
+
+msgid "Кожна дата бронюється окремо. Час занять зазначено за Києвом."
+msgstr "Book each date separately. All class times are shown in Kyiv time."
+
+msgid "Коротка анкета допоможе познайомитися з вашими очікуваннями. Не вказуйте тут діагнози або інші чутливі дані."
+msgstr "This short profile helps us understand your expectations. Do not include diagnoses or other sensitive information."
+
+msgid "Коротка історія"
+msgstr "Short history"
+
+msgid "Коротке знайомство з темою та налаштування."
+msgstr "A brief introduction to the theme and time to settle in."
+
+msgid "Майбутніх запланованих занять поки немає."
+msgstr "No upcoming classes are scheduled yet."
+
+msgid "Матеріали ще готуються. Зверніться до тренерки."
+msgstr "The materials are being prepared. Please contact your trainer."
+
+msgid "Маю досвід"
+msgstr "Some experience"
+
+msgid "Мова"
+msgstr "Language"
+
+msgid "Моя практика"
+msgstr "My practice"
+
+msgid "Мої бронювання"
+msgstr "My bookings"
+
+msgid "Мої записи"
+msgstr "My bookings"
+
+msgid "Мої повідомлення"
+msgstr "My notifications"
+
+msgid "Місткість кожної практики вказана в розкладі. Камерний формат залишає простір для пояснень і запитань."
+msgstr "Each class has a stated capacity. Small groups leave time for explanations and questions."
+
+msgid "Місце серед своїх."
+msgstr "A place to belong."
+
+msgid "Найближчі заняття"
+msgstr "Upcoming classes"
+
+msgid "Найближчі заплановані заняття (час за Києвом):"
+msgstr "Upcoming scheduled classes (Kyiv time):"
+
+msgid "Наприклад: як скасувати запис?"
+msgstr "For example: how do I cancel my booking?"
+
+msgid "Наступні"
+msgstr "Next"
+
+msgid "Не передавайте посилання іншим людям. Перехід за посиланням не підтверджує відвідування автоматично."
+msgstr "Do not share the link with others. Opening the link does not automatically confirm attendance."
+
+msgid "Невідомий статус."
+msgstr "Unknown status."
+
+msgid "Невідомо"
+msgstr "Unknown"
+
+msgid "Невідомі статуси"
+msgstr "Unknown outcomes"
+
+msgid "Немає бронювань проведених занять."
+msgstr "No bookings for completed classes."
+
+msgid "Немає підтвердженого бронювання або невідома дія."
+msgstr "No confirmed booking was found, or the action is unknown."
+
+msgid "Неявка"
+msgstr "Absent"
+
+msgid "Нове"
+msgstr "New"
+
+msgid "Нові правила застосовуються до нових бронювань після оновлення. Історичні записи збережено."
+msgstr "The new rules apply to new bookings after the update. Historical records are preserved."
+
+msgid "Оберіть результат і вкажіть причину до 400 символів."
+msgstr "Choose an outcome and enter a reason of up to 400 characters."
+
+msgid "Облік пізніх скасувань"
+msgstr "Late cancellation records"
+
+msgid "Обрати заняття"
+msgstr "Choose a class"
+
+msgid "Ознайомлено з правилами запису та скасування"
+msgstr "I have read the booking and cancellation guidelines"
+
+msgid "Оновлено"
+msgstr "Updated"
+
+msgid "Оплату погоджуйте з тренеркою. Онлайн-оплата на сайті поки недоступна."
+msgstr "Please arrange payment with the trainer. Online payment is not yet available on this website."
+
+msgid "Оплату, залишок абонемента, паузи й повернення коштів обліковує тренерка. Чат не списує й не повертає гроші."
+msgstr "The trainer maintains payments, remaining classes, pauses and refunds. The chat does not charge or refund money."
+
+msgid "Основи пілатесу"
+msgstr "Pilates basics"
+
+msgid "Основна практика з поясненнями й варіантами виконання."
+msgstr "The main practice with explanations and variations."
+
+msgid "Особистий зворотний зв’язок тренерки"
+msgstr "Personal trainer feedback"
+
+msgid "Оцінка заняття"
+msgstr "Class rating"
+
+msgid "Очікування від практики"
+msgstr "Your goals"
+
+msgid "Очікує обліку тренеркою"
+msgstr "Awaiting trainer review"
+
+msgid "Пакети діють 35 календарних днів від першого заняття. Першу практику оберіть протягом 14 днів після оплати. Доступна одна пауза до 7 днів за погодженням із тренеркою."
+msgstr "Packages last 35 calendar days from the first class. Choose that class within 14 days after payment. One pause of up to 7 days is available by agreement with your trainer."
+
+msgid "Панель тренера"
+msgstr "Trainer dashboard"
+
+msgid "Перевірити дані"
+msgstr "Check data"
+
+msgid "Перевірте дату, час, тривалість і доступні місця в розкладі. Спосіб підключення та умови оплати уточніть у тренерки. Онлайн-оплата у прототипі не підключена."
+msgstr "Check the date, time, duration and available places. Ask your trainer about joining and payment arrangements. Online payment is not available in this prototype."
+
+msgid "Переглянути довідку та правила"
+msgstr "Read the help and guidelines"
+
+msgid "Переглянути розклад"
+msgstr "View the schedule"
+
+msgid "Перед першим заняттям"
+msgstr "Before your first class"
+
+msgid "Перейти до бронювання"
+msgstr "Go to booking"
+
+msgid "Повідомлення"
+msgstr "Notifications"
+
+msgid "Повідомлень поки немає. Вони з’являтимуться після нових дій із бронюванням."
+msgstr "No notifications yet. They will appear after new booking actions."
+
+msgid "Познайомитися з форматом"
+msgstr "Explore the format"
+
+msgid "Позначити проведеним можна заняття за сьогодні або минулу дату."
+msgstr "Only classes on or before today can be marked as held."
+
+msgid "Позначити прочитаним"
+msgstr "Mark as read"
+
+msgid "Покажи розклад"
+msgstr "Show the schedule"
+
+msgid "Показано прайс для вибраної мови. Ціни у гривнях та євро встановлені окремо й не перераховуються за валютним курсом."
+msgstr "Prices follow your selected language. UAH and EUR prices are set separately and are not converted using an exchange rate."
+
+msgid "Показати"
+msgstr "Show"
+
+msgid "Поки немає історії відвідувань."
+msgstr "No attendance history yet."
+
+msgid "Помічник"
+msgstr "Assistant"
+
+msgid "Помічник Atmosfera"
+msgstr "Atmosfera Assistant"
+
+msgid "Помічник не визначає, які вправи безпечні за станом здоров’я. Питання щодо обмежень обговоріть із лікарем, а формат заняття - з тренером."
+msgstr "The assistant cannot assess which exercises are suitable for a medical condition. Discuss health restrictions with your doctor and the class format with your trainer."
+
+msgid "Помічник:"
+msgstr "Assistant:"
+
+msgid "Попередні"
+msgstr "Previous"
+
+msgid "Потребує уваги"
+msgstr "Needs attention"
+
+msgid "Починаю"
+msgstr "New to practice"
+
+msgid "Правила"
+msgstr "Guidelines"
+
+msgid "Практика з увагою до людини."
+msgstr "Practice with personal attention."
+
+msgid "Практикую регулярно"
+msgstr "Regular practice"
+
+msgid "Причина рішення"
+msgstr "Reason for the decision"
+
+msgid "Приєднатися до відеозустрічі"
+msgstr "Join the video class"
+
+msgid "Про Atmosfera"
+msgstr "About Atmosfera"
+
+msgid "Проведено"
+msgstr "Completed"
+
+msgid "Проведено занять"
+msgstr "Completed classes"
+
+msgid "Прогноз BG/BB"
+msgstr "BG/BB forecast"
+
+msgid "Профілі учасників"
+msgstr "Participant profiles"
+
+msgid "Прочитано"
+msgstr "Read"
+
+msgid "Підготовка та участь"
+msgstr "Preparation and participation"
+
+msgid "Підготовчі рухи."
+msgstr "Preparatory movements."
+
+msgid "Підключення до заняття"
+msgstr "Join your class"
+
+msgid "Підтвердження відвідувань"
+msgstr "Attendance confirmation"
+
+msgid "Підтвердження та зміни ваших записів. Повідомлення зберігаються на сайті; надсилання email і Telegram не підключено."
+msgstr "Booking confirmations and changes. Notifications are stored on this website; email and Telegram delivery are not connected."
+
+msgid "Підтверджено"
+msgstr "Confirmed"
+
+msgid "Підтвердіть чинні правила перед записом. Оновіть сторінку розкладу."
+msgstr "Confirm the current guidelines before booking. Refresh the schedule page."
+
+msgid "Пізнє"
+msgstr "Late"
+
+msgid "Пізнє скасування"
+msgstr "Late cancellation"
+
+msgid "Пізніх скасувань поки немає."
+msgstr "No late cancellations yet."
+
+msgid "Пілатес"
+msgstr "Pilates"
+
+msgid "Разове заняття"
+msgstr "Single class"
+
+msgid "Ранкова йога"
+msgstr "Morning yoga"
+
+msgid "Ранкова практика"
+msgstr "Morning practice"
+
+msgid "Редакція"
+msgstr "Revision"
+
+msgid "Результат обліку"
+msgstr "Review outcome"
+
+msgid "Реєстрація учасника"
+msgstr "Participant registration"
+
+msgid "Реєстрація учасника - Atmosfera"
+msgstr "Participant registration - Atmosfera"
+
+msgid "Ритм"
+msgstr "Your rhythm"
+
+msgid "Розгорнутий аналіз відвідуваності"
+msgstr "Detailed attendance analysis"
+
+msgid "Розклад"
+msgstr "Schedule"
+
+msgid "Розклад занять"
+msgstr "Class schedule"
+
+msgid "Рішення збережено в журналі. Автоматичної грошової операції не виконувалося."
+msgstr "The decision has been recorded. No automatic monetary transaction was performed."
+
+msgid "Самостійний запис закрито або час ще не заданий. Зверніться до тренерки."
+msgstr "Self-service booking is closed or the time is not set. Contact your trainer."
+
+msgid "Самостійний запис закрито. Зверніться до тренерки."
+msgstr "Self-service booking is closed. Contact your trainer."
+
+msgid "Своєчасне"
+msgstr "Timely"
+
+msgid "Серії занять"
+msgstr "Class series"
+
+msgid "Скасовано"
+msgstr "Cancelled"
+
+msgid "Скасування без втрати заняття до"
+msgstr "Cancel without losing a class credit by"
+
+msgid "Скасування запису"
+msgstr "Cancelling a booking"
+
+msgid "Скасувань поки немає."
+msgstr "No cancellations yet."
+
+msgid "Скасувати заняття"
+msgstr "Cancel class"
+
+msgid "Скасувати запис"
+msgstr "Cancel booking"
+
+msgid "Статус"
+msgstr "Status"
+
+msgid "Створи власний обліковий запис, щоб бронювати заняття."
+msgstr "Create your own account to book classes."
+
+msgid "Створити заняття"
+msgstr "Create a class"
+
+msgid "Створити повторювані заняття"
+msgstr "Create recurring classes"
+
+msgid "Сторінка"
+msgstr "Page"
+
+msgid "Стретчинг"
+msgstr "Stretching"
+
+msgid "Строк дії та умови використання пакета уточнюйте перед оплатою."
+msgstr "Please confirm package validity and usage terms before paying."
+
+msgid "Сформулювати відповідь локальною мовною моделлю"
+msgstr "Compose an answer using the local language model"
+
+msgid "Сформулювати відповідь мовною моделлю (запитання буде передано зовнішньому сервісу)"
+msgstr "Generate an answer with a language model (your question will be sent to an external service)"
+
+msgid "Таке відкрите звернення вже є."
+msgstr "An open request with this question already exists."
+
+msgid "Тарифи для занять тривалістю 60 хвилин"
+msgstr "Prices for 60-minute classes"
+
+msgid "Тренер скасував заняття"
+msgstr "The trainer cancelled the class"
+
+msgid "Тренерка"
+msgstr "Your trainer"
+
+msgid "Тренерка ще не додала посилання. Уточніть спосіб підключення через звернення на сайті."
+msgstr "Your trainer has not added the link yet. Use a support request on the website to ask how to join."
+
+msgid "Тривалість: 60 хвилин."
+msgstr "Duration: 60 minutes."
+
+msgid "Тут зібрано опубліковані матеріали, якими користується також помічник. Поточні дати та місця перевіряйте в розкладі."
+msgstr "These published materials are also used by the assistant. Check the schedule for current dates and availability."
+
+msgid "У вас немає майбутніх підтверджених записів."
+msgstr "You have no upcoming confirmed bookings."
+
+msgid "У довідці немає достатньої відповіді. Уточніть запитання або збережіть звернення для тренера."
+msgstr "The help articles do not contain enough information. Rephrase your question or save it for the trainer."
+
+msgid "У розкладі поки немає занять."
+msgstr "No classes are scheduled yet."
+
+msgid "Увійти"
+msgstr "Log in"
+
+msgid "Увійти для запису"
+msgstr "Log in to book"
+
+msgid "Уже маєш обліковий запис?"
+msgstr "Already have an account?"
+
+msgid "Умови повернення коштів, паузи абонемента та дедлайн скасування ще погоджуються."
+msgstr "Refund arrangements, package pauses and the cancellation deadline are still being finalised."
+
+msgid "Уточніть запитання у тренерки."
+msgstr "Please ask your trainer for clarification."
+
+msgid "Учасник"
+msgstr "Participant"
+
+msgid "Формат"
+msgstr "The format"
+
+msgid "Це скасування вже опрацьовано."
+msgstr "This cancellation has already been reviewed."
+
+msgid "Цей журнал не є платіжною системою. Пізнє скасування не рахується відвідуванням."
+msgstr "This log is not a payment system. A late cancellation is not counted as attendance."
+
+msgid "Ціни"
+msgstr "Prices"
+
+msgid "Ціни на заняття"
+msgstr "Class prices"
+
+msgid "Час для себе."
+msgstr "Time for yourself."
+
+msgid "Час усіх занять зазначено за Києвом."
+msgstr "All class times are shown in Kyiv time."
+
+msgid "Частину інформації треба уточнити у тренера: у знайдених джерелах її недостатньо."
+msgstr "Please clarify the missing information with the trainer; the retrieved sources are insufficient."
+
+msgid "Чернетки умов не застосовуються як автоматичні штрафи. Уточніть умови використання пакета до оплати."
+msgstr "Draft conditions are not applied as automatic penalties. Confirm the package conditions before paying."
+
+msgid "Чим допомогти?"
+msgstr "How can I help?"
+
+msgid "Швидкі запитання"
+msgstr "Quick questions"
+
+msgid "Ще немає облікового запису?"
+msgstr "Do not have an account yet?"
+
+msgid "Як проходить практика"
+msgstr "What happens in a class"
+
+msgid "Як скасувати запис?"
+msgstr "How do I cancel a booking?"
+
+msgid "грн"
+msgstr "UAH"
+
+msgid "з"
+msgstr "of"
+
+msgid "за Києвом"
+msgstr "Kyiv time"
+
+msgid "місць."
+msgstr "places."
+
+msgid "хв"
+msgstr "min"
